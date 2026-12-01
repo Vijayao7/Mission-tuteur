@@ -1,0 +1,345 @@
+[
+  {
+    "id": "achat_compare",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "adele_facture",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "alternatives_pins",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "anglais",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "appel_bellanger",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "appel_morin",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "argumentaire",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "argumentaire_fontaine",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "avoir_dubois",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "besoin_riviere",
+    "trailing_ms": 0.04
+  },
+  {
+    "id": "besoins_recurrents",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "binome_cejm",
+    "trailing_ms": 0.04,
+    "voice": "fr-FR-DeniseNeural"
+  },
+  {
+    "id": "binome_excel_25",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "binome_formules",
+    "trailing_ms": 0.04,
+    "voice": "fr-FR-DeniseNeural"
+  },
+  {
+    "id": "comparatif_tech",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "consigne_retour",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "contrat",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "contrat_cejm",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "couts_binome",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "devis_lenoir",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "diagnostic_cejm",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "equivalence",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "evenement_pro",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "gaetan_circuit",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "gestion",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "giselle_commande_guidee",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "giselle_crm_contact",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "giselle_crm_echange",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "giselle_crm_relance",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "giselle_tournee",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "giselle_transfert",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "groupe_offre_25",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "hugo_depot",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "hugo_sources",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "hugo_voix_offre",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "ines_cejm",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "ines_contrat",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "ines_synthese",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "jacques_comparer",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "jacques_familles",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "jacques_tournee_observer",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "lea_argumentaire",
+    "trailing_ms": 0.0,
+    "voice": "fr-FR-DeniseNeural"
+  },
+  {
+    "id": "lea_besoins",
+    "trailing_ms": 0.25,
+    "voice": "fr-FR-DeniseNeural"
+  },
+  {
+    "id": "lea_oral_anglais",
+    "trailing_ms": 0.0,
+    "voice": "fr-FR-DeniseNeural"
+  },
+  {
+    "id": "marge",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "maya_decouverte",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "mini_presentation",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "nicolas_point_integration",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "objection_belmont",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "offre_groupe",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "oral_anglais",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "oral_anglais_binome",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "point_maya",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "priorites_point_femme",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "priorites_point_homme",
+    "trailing_ms": 0.04
+  },
+  {
+    "id": "prospection_autonomie_cadree",
+    "trailing_ms": 0.17
+  },
+  {
+    "id": "rappel_devis_avelin",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "recap_tournee",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "reception_ecart",
+    "trailing_ms": 0.04
+  },
+  {
+    "id": "reference_vin",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "relance_fontaine",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "reponse_documentee",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "retour_femme",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "retour_homme",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "sami_creneau",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "sami_excel",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "sami_marge",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "satisfaction_morel",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "sources_groupe",
+    "trailing_ms": 0.08,
+    "voice": "fr-FR-DeniseNeural"
+  },
+  {
+    "id": "sources_synthese",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "synthese_binome",
+    "trailing_ms": 0.67,
+    "voice": "fr-FR-DeniseNeural"
+  },
+  {
+    "id": "thierry_observer",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "thierry_reperes",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "tournee_garages",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "trap_avoir_long",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "trap_copie_groupe_long",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "trap_delai_long",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "trap_faux_crm_long",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "trap_reference_long",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "trap_remise_long",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "trap_surcharge_long",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "trap_urgence_achat_long",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "veille_famille",
+    "trailing_ms": 0.0
+  },
+  {
+    "id": "veille_tech",
+    "trailing_ms": 0.0
+  }
+]

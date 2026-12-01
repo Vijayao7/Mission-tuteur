@@ -1,0 +1,15 @@
+{
+  "version": 13,
+  "asset": "open_space_equipe.webp",
+  "type": "generated_image",
+  "generator": "image_gen built-in",
+  "reference": {
+    "name": "Essai_livret_Adrien.html",
+    "library_file_id": "libfile_e00ebe7117e08191b3464fa11d5b5446",
+    "version": 122,
+    "page": "livretSources[12][0]"
+  },
+  "sha256": "38640c7dcc30e2d26dc73551ef4a600f0c4511ebd0dce8ba4bdd7e5d3c157bd2",
+  "animation": "SVG/CSS steam and window light only; people remain still",
+  "stock_video_included": false
+}

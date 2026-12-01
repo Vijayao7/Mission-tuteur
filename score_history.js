@@ -1,0 +1,10 @@
+/* Local score comparisons, isolated by player name. No network or plaintext name storage. */
+(function(root){'use strict';
+function profileKey(name){let hash=2166136261;for(const char of name.trim().toLocaleLowerCase('fr-FR'))hash=Math.imul(hash^char.charCodeAt(0),16777619);return 'tempoAdrienScoresV7:'+ (hash>>>0).toString(16);}
+class ScoreHistory{
+ constructor(storage){this.storage=storage;this.memory=new Map();}
+ load(key){if(this.memory.has(key))return this.memory.get(key);let value;try{value=JSON.parse(this.storage?.getItem(key)||'null');}catch{}if(!value||!Array.isArray(value.history))value={count:0,best:0,history:[]};value.history=value.history.filter(x=>typeof x.id==='string'&&Number.isFinite(x.score)&&x.score>=0);value.count=Number.isFinite(value.count)?value.count:value.history.length;value.best=Math.max(Number.isFinite(value.best)?value.best:0,...value.history.map(x=>x.score));const candidate=value.bestRun;value.bestRun=candidate&&candidate.score===value.best&&Number.isInteger(candidate.number)&&candidate.number>0?candidate:value.history.find(x=>x.score===value.best&&Number.isInteger(x.number)&&x.number>0)||null;this.memory.set(key,value);return value;}
+ record(name,result){const key=profileKey(name),data=this.load(key);const existing=data.history.findIndex(x=>x.id===result.id);if(existing>=0)return {previous:data.history[existing-1]||null,current:data.history[existing],best:data.best,bestRun:data.bestRun,count:data.count};const previous=data.history.at(-1)||null;const current={...result,number:++data.count};data.history.push(current);if(current.score>data.best||(!data.bestRun&&current.number===1))data.bestRun={...current};data.best=Math.max(data.best,current.score);if(data.history.length>50)data.history.splice(0,data.history.length-50);this.memory.set(key,data);try{this.storage?.setItem(key,JSON.stringify(data));}catch{}return {previous,current,best:data.best,bestRun:data.bestRun,count:data.count};}
+}
+root.TempoHistory={ScoreHistory,profileKey};if(typeof module!=='undefined')module.exports=root.TempoHistory;
+})(typeof window!=='undefined'?window:globalThis);

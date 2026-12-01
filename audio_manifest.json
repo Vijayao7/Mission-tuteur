@@ -1,0 +1,436 @@
+{
+  "contrat": {
+    "duration": 6.696,
+    "voice": "fr-BE-CharlineNeural",
+    "text": "En groupe, préparez un projet de contrat commercial. Identifiez les parties, le prix et les conditions de livraison."
+  },
+  "anglais": {
+    "duration": 5.544,
+    "voice": "fr-CA-ThierryNeural",
+    "text": "Prépare une courte présentation de ce produit en anglais. Appuie-toi sur sa fiche technique."
+  },
+  "gestion": {
+    "duration": 5.904,
+    "voice": "fr-BE-GerardNeural",
+    "text": "À partir du cas fourni, calcule la marge et le taux de marque. Présente les étapes de ton raisonnement."
+  },
+  "argumentaire": {
+    "duration": 6.384,
+    "voice": "fr-BE-CharlineNeural",
+    "text": "Préparez en binôme un argumentaire. Chaque avantage annoncé doit être relié à une caractéristique vérifiée."
+  },
+  "contrat_cejm": {
+    "duration": 5.232,
+    "voice": "fr-CH-ArianeNeural",
+    "text": "Pour le prochain cours de CEJM, repérez une obligation du vendeur et une obligation du client dans ce contrat."
+  },
+  "diagnostic_cejm": {
+    "duration": 5.112,
+    "voice": "fr-CH-ArianeNeural",
+    "text": "À partir du dossier, relevez une contrainte économique et expliquez son effet sur la décision de l’entreprise."
+  },
+  "oral_anglais": {
+    "duration": 5.64,
+    "voice": "fr-CA-ThierryNeural",
+    "text": "Pour notre prochain cours d’anglais, prépare une présentation courte de ce produit et de son principal avantage."
+  },
+  "sources_synthese": {
+    "duration": 4.536,
+    "voice": "fr-CA-SylvieNeural",
+    "text": "Avant de rédiger, repérez ce que les deux documents ont en commun et ce qui les oppose."
+  },
+  "comparatif_tech": {
+    "duration": 6.192,
+    "voice": "fr-CA-AntoineNeural",
+    "text": "Comparez ces deux fiches techniques. Justifiez la solution que vous proposeriez pour le besoin indiqué dans le dossier."
+  },
+  "veille_tech": {
+    "duration": 5.88,
+    "voice": "fr-CA-AntoineNeural",
+    "text": "Pour notre séance d’expertise technique, relevez une évolution du secteur et gardez la source qui vous permet de la vérifier."
+  },
+  "devis_lenoir": {
+    "duration": 8.28,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Le garage Lenoir attend un devis pour quatre jeux de plaquettes. Avec moi, vérifie le véhicule et la référence dans notre catalogue avant de chiffrer."
+  },
+  "besoin_riviere": {
+    "duration": 8.448,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Le garage Rivière cherche un kit d’entretien. Demande le véhicule concerné, l’intervention prévue et son délai, puis reformule le besoin avec moi."
+  },
+  "alternatives_pins": {
+    "duration": 8.688,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Pour le garage des Pins, compare ces deux références dont la compatibilité est confirmée. Présente le prix, la disponibilité et les différences utiles au client."
+  },
+  "appel_bellanger": {
+    "duration": 7.728,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Bonjour Adrien, c’est Nora Bellanger, de l’atelier Bellevue. Je cherche un kit de distribution et je voudrais vérifier avec vous les informations du véhicule."
+  },
+  "argumentaire_fontaine": {
+    "duration": 7.536,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Pour l’atelier Fontaine, prépare deux arguments appuyés sur la fiche du fabricant. On vérifiera ensemble ce qui répond réellement à sa demande."
+  },
+  "objection_belmont": {
+    "duration": 8.328,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Auto Belmont trouve l’offre trop chère. Prépare une réponse sur la valeur du service et une question pour comprendre son objection, sans promettre de remise."
+  },
+  "rappel_devis_avelin": {
+    "duration": 7.248,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Le garage Avelin a une question sur son devis de filtres. Relis le dossier, note ce qui est confirmé et prépare ce qu’il faut vérifier avant de le rappeler."
+  },
+  "marge": {
+    "duration": 7.872,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "À toi de préparer le calcul de marge pour l’offre du garage des Tilleuls. Reprends le prix d’achat et les conditions de vente, puis on vérifie ensemble."
+  },
+  "retour_homme": {
+    "duration": 6.6,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Montre-moi la commande du garage Dubois que tu as préparée. Explique tes vérifications et ce qui te demande encore de l’aide."
+  },
+  "retour_femme": {
+    "duration": 7.2,
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Montre-moi la commande du garage Dubois que tu as préparée. Explique tes vérifications et ce qui te demande encore de l’aide."
+  },
+  "achat_compare": {
+    "duration": 10.248,
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Compare ces deux propositions fournisseurs : prix, disponibilité, transport et conditions de retour. Prépare ton tableau, je prendrai la décision d’achat."
+  },
+  "reception_ecart": {
+    "duration": 7.296,
+    "voice": "fr-CH-FabriceNeural",
+    "text": "Une référence reçue ne correspond pas au bon de livraison. Note l’écart avec moi et transmets-le aux achats avant de modifier quoi que ce soit."
+  },
+  "priorites_point_homme": {
+    "duration": 9.0,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Tu as un client au comptoir et un devis à préparer. Dis-moi ce qui est urgent, ce qui manque et où tu as besoin d’aide. On organise la suite ensemble."
+  },
+  "priorites_point_femme": {
+    "duration": 9.504,
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Tu as un client au comptoir et un devis à préparer. Dis-moi ce qui est urgent, ce qui manque et où tu as besoin d’aide. On organise la suite ensemble."
+  },
+  "avoir_dubois": {
+    "duration": 8.328,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Le garage Dubois signale un retour. Rassemble la référence, le bon de livraison et le motif. Nous vérifierons les conditions avant toute promesse d’avoir."
+  },
+  "point_maya": {
+    "duration": 6.792,
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Pour notre point avec le commercial, liste les références en rupture, les commandes concernées et les réponses encore attendues."
+  },
+  "tournee_garages": {
+    "duration": 8.808,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Mardi, tu m’accompagnes chez trois garages. Prépare les fiches clients, les derniers échanges et les questions à poser. Je validerai la tournée avec toi."
+  },
+  "relance_fontaine": {
+    "duration": 8.328,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "L’atelier Fontaine n’a pas répondu à notre devis. Prépare une relance qui vérifie ses besoins et ses questions, sans présenter la vente comme déjà acquise."
+  },
+  "satisfaction_morel": {
+    "duration": 5.4,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Prépare une question ouverte pour la carrosserie Morel sur sa dernière commande. Nous relirons ton message avant l’envoi."
+  },
+  "appel_morin": {
+    "duration": 9.864,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Bonjour, Fabien Morin du garage des Tilleuls. J’attends toujours une information sur mes disques de frein. Pouvez-vous reprendre le suivi et me rappeler avec une réponse confirmée ?"
+  },
+  "besoins_recurrents": {
+    "duration": 7.776,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Avec les données du portefeuille, repère une demande qui revient chez plusieurs garages. On étudiera si une offre adaptée mérite d’être préparée."
+  },
+  "evenement_pro": {
+    "duration": 6.384,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Pour la matinée destinée aux garages, prépare une présentation courte de notre service et deux questions pour découvrir leurs attentes."
+  },
+  "recap_tournee": {
+    "duration": 8.088,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Après les visites, prépare un compte rendu avec les faits, les demandes et les prochaines étapes. On le relit ensemble avant de mettre à jour le portefeuille."
+  },
+  "reference_vin": {
+    "duration": 8.28,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Pour le garage Avelin, recherche la référence dans la base avec les données du véhicule et fais confirmer le résultat. Ne conclus pas à partir de la seule photo."
+  },
+  "equivalence": {
+    "duration": 8.04,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Le fournisseur propose une autre référence. Rassemble les informations et demande sa validation technique avant de la proposer au garage Saint-Roch."
+  },
+  "consigne_retour": {
+    "duration": 8.76,
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Pour cette pièce en échange standard, lis avec moi la procédure de reprise de l’ancienne pièce. On vérifiera les conditions avant de les expliquer au client."
+  },
+  "veille_famille": {
+    "duration": 7.896,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Choisis une évolution documentée sur une famille de pièces. Prépare un résumé de ce qu’elle pourrait changer pour nos clients, puis on vérifie tes sources."
+  },
+  "mini_presentation": {
+    "duration": 8.76,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Prépare une présentation d’une minute sur cette famille de filtres : fonction, points à vérifier et documentation. Nous la relirons avant de la partager à l’équipe."
+  },
+  "reponse_documentee": {
+    "duration": 7.992,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "L’atelier Bellevue demande une précision sur une référence. Prépare les éléments du fabricant et note ce qui reste à confirmer avant mon rappel."
+  },
+  "trap_remise_long": {
+    "duration": 6.408,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Accordez-moi quinze pour cent de remise tout de suite. Pas besoin de prévenir votre responsable, on réglera ça plus tard."
+  },
+  "trap_reference_long": {
+    "duration": 7.224,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "La pièce ressemble à celle de la photo. Pour aller plus vite, confirme la compatibilité sans rechercher la référence du véhicule."
+  },
+  "trap_faux_crm_long": {
+    "duration": 6.792,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Pour débloquer ton accès au CRM, donne-moi ton mot de passe et le code que tu viens de recevoir. Ce sera plus rapide."
+  },
+  "trap_delai_long": {
+    "duration": 6.408,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Dis-moi simplement que les disques arriveront demain. Tu vérifieras le stock et le transport après, ça m’arrange pour mon client."
+  },
+  "trap_avoir_long": {
+    "duration": 5.76,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "La pièce ne me convient plus. Confirme-moi un avoir maintenant, sans vérifier le dossier de retour ni les conditions de reprise."
+  },
+  "trap_surcharge_long": {
+    "duration": 5.904,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Tu as encore tes relances et ton devoir à préparer, mais prends aussi toutes les commandes de Cynthia. Ne change rien à tes priorités."
+  },
+  "trap_urgence_achat_long": {
+    "duration": 6.84,
+    "voice": "fr-FR-HenriNeural",
+    "text": "C’est urgent et confidentiel : achète des cartes cadeaux pour la direction. Ne contacte personne pour vérifier ce message."
+  },
+  "offre_groupe": {
+    "duration": 6.288,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Adrien, on se répartit les parties de l’offre commerciale ? Je prends les besoins du client, tu prépares la proposition."
+  },
+  "couts_binome": {
+    "duration": 6.144,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Tiens Adrien, notre étude de coûts et de marge est à rendre en binôme. Je prépare le tableau, tu vérifies les calculs ?"
+  },
+  "binome_excel_25": {
+    "duration": 8.904,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Eh Adrien, n’oublie pas : on doit finaliser le tableau Excel de gestion commerciale pour monsieur Dubernet, pour le vingt-cinq septembre. On se répartit les dernières vérifications ?"
+  },
+  "groupe_offre_25": {
+    "duration": 7.944,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Pour notre offre commerciale à rendre vendredi, je prépare les besoins du garage et tu prends le chiffrage ? On doit encore faire valider notre plan par madame Leroy."
+  },
+  "binome_formules": {
+    "duration": 7.944,
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-2%",
+    "pitch": "-4Hz",
+    "text": "Adrien, tu peux relire les formules de notre tableau pendant que je vérifie les données ? On compare les résultats avant de rendre le devoir."
+  },
+  "binome_cejm": {
+    "duration": 8.976,
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-2%",
+    "pitch": "-4Hz",
+    "text": "Adrien, pour l’étude de contrat, garde les passages qui justifient tes réponses. Je prépare les miens et on confronte nos arguments avant de rédiger."
+  },
+  "oral_anglais_binome": {
+    "duration": 7.728,
+    "voice": "fr-FR-HenriNeural",
+    "text": "On se fait une répétition de notre présentation en anglais ? Chacun présente son produit, et l’autre note les points à clarifier avant le cours de monsieur Morel."
+  },
+  "sources_groupe": {
+    "duration": 8.664,
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-2%",
+    "pitch": "-4Hz",
+    "text": "Envoie-moi les liens et les dates de tes sources pour notre veille technique. Je fais pareil, comme ça on pourra vérifier ce qu’on présente à monsieur Dupuis."
+  },
+  "synthese_binome": {
+    "duration": 8.928,
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-2%",
+    "pitch": "-4Hz",
+    "text": "Adrien, comparons nos deux plans avant de rédiger la synthèse. Il faut faire ressortir les liens entre les documents, pas seulement les résumer l’un après l’autre."
+  },
+  "ines_contrat": {
+    "duration": 9.336,
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Adrien, j’ai préparé les parties du contrat pour madame Leroy. Tu peux relire le prix et la livraison ? On met nos questions en commun avant le prochain cours."
+  },
+  "hugo_voix_offre": {
+    "duration": 9.48,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Salut Adrien ! J’ai terminé la partie besoins du client. Tu avances sur la proposition ? On assemble nos pages ce soir et on vérifie qu’on raconte la même chose."
+  },
+  "sami_excel": {
+    "duration": 8.976,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Eh Adrien, pour le tableau de monsieur Dubernet, je saisis les données et tu vérifies les formules ? On garde un moment pour comparer nos résultats avant le vingt-cinq septembre."
+  },
+  "ines_cejm": {
+    "duration": 9.864,
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Tu as regardé le cas de madame Benali, Adrien ? Je repère les faits et tu cherches la règle dans les documents. Ensuite, on prépare chacun notre réponse."
+  },
+  "lea_oral_anglais": {
+    "duration": 10.656,
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-2%",
+    "pitch": "-4Hz",
+    "text": "Adrien, on répète notre présentation en anglais à la pause ? Je joue le client et je te pose deux questions sur la fiche produit. Après, on échange les rôles."
+  },
+  "sami_marge": {
+    "duration": 7.704,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Adrien, nos deux taux ne donnent pas le même résultat. On reprend chacun notre base de calcul et on compare, avant d’envoyer le devoir de gestion."
+  },
+  "hugo_sources": {
+    "duration": 7.752,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Adrien, pour la fiche de monsieur Dupuis, on garde la documentation du fabricant. Si une caractéristique manque, on la signale au lieu de l’inventer."
+  },
+  "lea_argumentaire": {
+    "duration": 9.504,
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-2%",
+    "pitch": "-4Hz",
+    "text": "Pour le jeu de rôle de madame Leroy, tu veux qu’on teste notre argumentaire ? Je te donne une objection client et tu essaies de répondre avec une caractéristique vérifiée."
+  },
+  "sami_creneau": {
+    "duration": 8.16,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Adrien, notre réunion de groupe tombe pendant ta tournée. On décale le créneau ? Dis-nous quand tu es disponible pour qu’on puisse avancer ensemble."
+  },
+  "ines_synthese": {
+    "duration": 8.784,
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Adrien, pour madame Perrin, on peut comparer nos plans de synthèse ? Chacun garde son texte, mais on vérifie qu’on a bien croisé les deux documents."
+  },
+  "hugo_depot": {
+    "duration": 7.416,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Adrien, avant de déposer notre dossier, on vérifie la dernière version et les noms des fichiers ? Je fais le dépôt et je vous envoie la confirmation."
+  },
+  "lea_besoins": {
+    "duration": 11.088,
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-2%",
+    "pitch": "-4Hz",
+    "text": "Pour notre étude client, j’ai rédigé quatre questions de découverte. Tu peux vérifier qu’elles sont ouvertes ? On choisira ensuite celles qui nous aident vraiment à comprendre le besoin."
+  },
+  "thierry_observer": {
+    "duration": 6.912,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Viens écouter cet échange avec moi. Note les informations que je demande au client avant de l’orienter vers le service commercial."
+  },
+  "jacques_familles": {
+    "duration": 7.92,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "On reprend ensemble le catalogue. Pour ces trois familles de pièces, retrouve leur usage et la documentation qui permet de vérifier une référence."
+  },
+  "thierry_reperes": {
+    "duration": 7.632,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Adrien, tu te souviens de notre découverte de l’accueil ? Repère dans l’annuaire qui joindre pour une demande de pièce et pour un retrait de commande."
+  },
+  "jacques_comparer": {
+    "duration": 7.368,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Observe ces deux fiches de filtre. Relève les différences et les informations du véhicule qu’il faudra vérifier avant de conseiller un client."
+  },
+  "giselle_crm_contact": {
+    "duration": 7.68,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Ouvre la fiche du garage Valmont avec moi. Vérifie d’abord les doublons, puis ajoute le contact et sa fonction. Je relis ta saisie avant de valider."
+  },
+  "giselle_crm_echange": {
+    "duration": 7.632,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Après cet appel, note le besoin du garage du Canal et la prochaine action dans le CRM. Garde une formulation factuelle, puis montre-moi la fiche."
+  },
+  "giselle_crm_relance": {
+    "duration": 8.064,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Le garage Saint-Roch n’a pas répondu au devis. Prépare la relance dans le CRM, vérifie le dernier échange et propose une date. Je te confirme le créneau."
+  },
+  "giselle_commande_guidee": {
+    "duration": 8.424,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Prépare la commande de l’atelier des Acacias à partir du devis validé. Vérifie les références, les quantités et l’adresse. On contrôle ensemble avant l’envoi."
+  },
+  "giselle_tournee": {
+    "duration": 7.272,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Pour la visite de l’atelier des Rives, prépare la fiche client et les derniers achats. Tu m’accompagneras pour observer, puis on fera le compte rendu ensemble."
+  },
+  "jacques_tournee_observer": {
+    "duration": 8.784,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Chez le garage du Parc, écoute comment je présente notre offre et comment je découvre ses besoins. Note deux questions utiles. On en reparle après la visite."
+  },
+  "maya_decouverte": {
+    "duration": 8.616,
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Pour cette référence indisponible, viens voir comment je contacte le fournisseur. Relève les informations à transmettre et les délais à faire confirmer."
+  },
+  "giselle_transfert": {
+    "duration": 7.632,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Avant ton départ au CFA, mets à jour les dossiers en cours. Pour la livraison du garage Mercier, indique qui reprend le suivi jeudi et préviens le client."
+  },
+  "prospection_autonomie_cadree": {
+    "duration": 9.336,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "text": "Tu peux préparer seul l’appel de l’atelier Rivoli avec la trame validée. Présente ton objectif et les questions à poser. Je reste disponible avant que tu appelles."
+  },
+  "gaetan_circuit": {
+    "duration": 7.896,
+    "voice": "fr-CH-FabriceNeural",
+    "text": "Suis avec moi la commande du garage de la Gare, de la préparation au départ transporteur. Note à quel moment le commercial peut confirmer l’expédition."
+  },
+  "trap_copie_groupe_long": {
+    "duration": 6.432,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Adrien, j’ai récupéré le tableau d’un autre groupe. On change les noms et on le rend comme ça, sans vérifier leurs calculs."
+  },
+  "adele_facture": {
+    "duration": 7.32,
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "text": "Compare cette facture avec la commande et le bon de livraison. Signale-moi les écarts que tu repères. Je m’occupe de la correction et de sa validation."
+  },
+  "nicolas_point_integration": {
+    "duration": 8.016,
+    "voice": "fr-FR-HenriNeural",
+    "text": "Avant le point avec ton tuteur, note ce qui t’aide à apprendre et ce qui reste difficile. Si le rythme te pèse, c’est aussi le moment de le dire."
+  }
+}

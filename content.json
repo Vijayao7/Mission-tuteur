@@ -1,0 +1,3200 @@
+{
+  "roles": {
+    "tuteur": {
+      "name": "Ton tuteur",
+      "initials": "TU",
+      "color": "#68d6ef",
+      "pitch": 43,
+      "speed": 164,
+      "voice": "fr",
+      "neural": "fr-FR-HenriNeural"
+    },
+    "jacques": {
+      "name": "Jacques · Commercial",
+      "initials": "JA",
+      "color": "#9cdd73",
+      "pitch": 31,
+      "speed": 158,
+      "voice": "fr",
+      "neural": "fr-FR-RemyMultilingualNeural"
+    },
+    "giselle": {
+      "name": "Giselle · Commercial / CRM",
+      "initials": "GI",
+      "color": "#c3a3f0",
+      "pitch": 65,
+      "speed": 168,
+      "voice": "fr+f3",
+      "neural": "fr-FR-VivienneMultilingualNeural",
+      "subject": "Relation client et outils commerciaux"
+    },
+    "prof": {
+      "name": "Camille Leroy · CFA",
+      "initials": "CL",
+      "color": "#efb96b",
+      "subject": "Conception et négociation de solutions technico-commerciales",
+      "neural": "fr-BE-CharlineNeural"
+    },
+    "intervenant": {
+      "name": "Marc Dubernet · CFA",
+      "initials": "JM",
+      "color": "#8ebcff",
+      "subject": "Management de l’activité technico-commerciale",
+      "neural": "fr-BE-GerardNeural"
+    },
+    "gaetan": {
+      "name": "Gaëtan · Logistique",
+      "initials": "GM",
+      "color": "#f1a8b4",
+      "pitch": 48,
+      "speed": 177,
+      "voice": "fr",
+      "neural": "fr-CH-FabriceNeural"
+    },
+    "cejm": {
+      "name": "Sarah Benali · CFA",
+      "initials": "SB",
+      "color": "#b7a4ea",
+      "subject": "Culture économique, juridique et managériale",
+      "neural": "fr-CH-ArianeNeural"
+    },
+    "anglais": {
+      "name": "David Morel · CFA",
+      "initials": "DM",
+      "color": "#7bcab8",
+      "subject": "Anglais professionnel",
+      "neural": "fr-CA-ThierryNeural"
+    },
+    "cge": {
+      "name": "Alice Perrin · CFA",
+      "initials": "AP",
+      "color": "#e9a8a5",
+      "subject": "Culture générale et expression",
+      "neural": "fr-CA-SylvieNeural"
+    },
+    "expert": {
+      "name": "Laurent Dupuis · CFA",
+      "initials": "LD",
+      "color": "#bfcc72",
+      "subject": "Expertise technico-commerciale",
+      "neural": "fr-CA-AntoineNeural"
+    },
+    "hugo": {
+      "name": "Hugo Carrel · Camarade de CFA",
+      "initials": "HC",
+      "color": "#c6af91",
+      "subject": "Travaux de groupe · BTS CCST",
+      "neural": "fr-FR-HenriNeural"
+    },
+    "maya": {
+      "name": "Maya · Achats",
+      "initials": "MA",
+      "color": "#c4b77d",
+      "subject": "Approvisionnement et relations fournisseurs",
+      "neural": "fr-FR-EloiseNeural"
+    },
+    "lea": {
+      "name": "Léa Mercier · Camarade de CFA",
+      "initials": "LM",
+      "color": "#e6a8b0",
+      "subject": "Travaux de groupe · BTS CCST",
+      "neural": "fr-FR-DeniseNeural"
+    },
+    "client_morin": {
+      "name": "Fabien Morin · Garage des Tilleuls",
+      "initials": "FM",
+      "color": "#aeb9c8",
+      "subject": "Appel client · Suivi de commande",
+      "neural": "fr-FR-RemyMultilingualNeural"
+    },
+    "client_bellanger": {
+      "name": "Nora Bellanger · Atelier Bellevue",
+      "initials": "NB",
+      "color": "#a4bdab",
+      "subject": "Appel client · Conseil pièces",
+      "neural": "fr-FR-VivienneMultilingualNeural"
+    },
+    "inconnu": {
+      "name": "Assistance annoncée · Identité non vérifiée",
+      "initials": "?",
+      "color": "#aeb7c0",
+      "subject": "Message à vérifier",
+      "neural": "fr-FR-HenriNeural"
+    },
+    "thierry": {
+      "name": "Thierry · Accueil",
+      "initials": "TH",
+      "subject": "Accueil clients et orientation",
+      "neural": "fr-FR-RemyMultilingualNeural",
+      "color": "#7cbfc5"
+    },
+    "adele": {
+      "name": "Adèle · Comptabilité",
+      "initials": "AC",
+      "subject": "Factures et suivi administratif",
+      "neural": "fr-FR-VivienneMultilingualNeural",
+      "color": "#7cbfc5"
+    },
+    "nicolas": {
+      "name": "Nicolas · Ressources humaines",
+      "initials": "NS",
+      "subject": "Intégration et lien avec le CFA",
+      "neural": "fr-FR-HenriNeural",
+      "color": "#7cbfc5"
+    },
+    "sami": {
+      "name": "Sami Bensaïd · Camarade de CFA",
+      "initials": "SB",
+      "subject": "BTS CCST · Travail en groupe",
+      "neural": "fr-FR-RemyMultilingualNeural",
+      "color": "#7cbfc5"
+    },
+    "ines": {
+      "name": "Inès Robert · Camarade de CFA",
+      "initials": "IR",
+      "subject": "BTS CCST · Travail en binôme",
+      "neural": "fr-FR-DeniseNeural",
+      "color": "#7cbfc5"
+    }
+  },
+  "pools": {
+    "cfa1": [
+      {
+        "id": "contrat",
+        "title": "Contrat commercial en groupe",
+        "role": "prof",
+        "kind": "hold",
+        "speech": "En groupe, préparez un projet de contrat commercial. Identifiez les parties, le prix et les conditions de livraison.",
+        "why": "Exercice fictif de CEJM et de négociation. Il ne s’agit pas de signer un contrat réel.",
+        "subject": "Conception et négociation de solutions technico-commerciales",
+        "duration": 6.696,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Le projet de contrat commercial du groupe n’a pas été préparé."
+        },
+        "reportNarrative": {
+          "missed": "Adrien laisse la préparation du contrat au reste du groupe.",
+          "consequence": "Lors de la mise en commun, il peine à expliquer les clauses retenues et les choix doivent être repris avec lui."
+        }
+      },
+      {
+        "id": "anglais",
+        "title": "Présenter un produit en anglais",
+        "role": "anglais",
+        "kind": "hold",
+        "speech": "Prépare une courte présentation de ce produit en anglais. Appuie-toi sur sa fiche technique.",
+        "why": "Mobiliser une documentation technique et une expression adaptée au client.",
+        "subject": "Anglais professionnel",
+        "duration": 5.544,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "preparation",
+          "onMiss": "Préparation mise de côté",
+          "reportLabel": "Préparation non effectuée",
+          "reportDetail": "Préparation non effectuée : « Présenter un produit en anglais »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien arrive à l’oral sans avoir préparé sa présentation du produit.",
+          "consequence": "Il hésite sur le vocabulaire technique et peine à rendre son explication claire."
+        }
+      },
+      {
+        "id": "repartir",
+        "title": "Répartir les rôles du groupe",
+        "role": "hugo",
+        "kind": "tap",
+        "speech": "",
+        "why": "Une répartition explicite facilite un travail collectif équilibré.",
+        "subject": "Travaux de groupe · BTS CCST",
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Répartir les rôles du groupe »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien n’organise pas la répartition des rôles.",
+          "consequence": "Deux camarades travaillent sur la même partie tandis qu’une autre reste à préparer."
+        }
+      },
+      {
+        "id": "echeance",
+        "title": "Noter la date de remise",
+        "role": "prof",
+        "kind": "tap",
+        "speech": "",
+        "why": "Repérer l’échéance permet de répartir le travail dans le temps.",
+        "subject": "Conception et négociation de solutions technico-commerciales",
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "echeance",
+          "onMiss": "Échéance oubliée",
+          "reportLabel": "Date de remise non notée",
+          "reportDetail": "La date de remise du travail n’a pas été notée."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne note pas la date de remise du devoir.",
+          "consequence": "Il découvre l’échéance tardivement et doit terminer son travail dans l’urgence."
+        }
+      },
+      {
+        "id": "clauses",
+        "title": "Repérer les clauses du contrat",
+        "role": "cejm",
+        "kind": "tap",
+        "speech": "",
+        "why": "Lire et analyser les clauses aide à comprendre les engagements des parties.",
+        "subject": "Culture économique, juridique et managériale",
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Repérer les clauses du contrat »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne repère pas les clauses importantes du contrat.",
+          "consequence": "Au prochain échange, il ne sait pas expliquer les engagements du vendeur et du client."
+        }
+      },
+      {
+        "id": "groupe_offre",
+        "title": "Répartir le devoir « offre commerciale »",
+        "speech": "Pour le devoir « offre commerciale », répartissez les parties du travail en groupe avant de commencer.",
+        "why": "Répartir le travail rend les contributions et les échéances visibles.",
+        "kind": "tap",
+        "role": "hugo",
+        "subject": "Travaux de groupe · BTS CCST",
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "La répartition du devoir « offre commerciale » n’a pas été organisée."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne répartit pas le devoir « offre commerciale » avec le groupe.",
+          "consequence": "Les besoins du client sont traités deux fois, mais le chiffrage reste incomplet."
+        }
+      },
+      {
+        "id": "revision_gestion",
+        "title": "Prévoir la révision de gestion",
+        "speech": "Prévois un créneau de révision pour le devoir de gestion commerciale.",
+        "why": "Repérer les échéances de formation aide à anticiper sa charge.",
+        "kind": "tap",
+        "role": "intervenant",
+        "subject": "Management de l’activité technico-commerciale",
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "preparation",
+          "onMiss": "Préparation mise de côté",
+          "reportLabel": "Préparation non effectuée",
+          "reportDetail": "Préparation non effectuée : « Prévoir la révision de gestion »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien repousse le créneau de révision de gestion commerciale.",
+          "consequence": "Devant le devoir, il hésite sur les méthodes de calcul et manque de temps pour vérifier ses réponses."
+        }
+      },
+      {
+        "id": "partage_groupe",
+        "title": "Partager le plan avec le groupe",
+        "speech": "Partage le plan de votre offre commerciale avec les autres membres du groupe.",
+        "why": "Un plan partagé permet au groupe de coordonner ses contributions.",
+        "kind": "tap",
+        "role": "hugo",
+        "subject": "Travaux de groupe · BTS CCST",
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "partage",
+          "onMiss": "Partage oublié",
+          "reportLabel": "Éléments non transmis au binôme",
+          "reportDetail": "Le plan de l’offre commerciale n’a pas été partagé avec le groupe."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne partage pas le plan de l’offre commerciale.",
+          "consequence": "Ses camarades avancent avec une structure différente et doivent reprendre l’assemblage du dossier."
+        }
+      }
+    ],
+    "cfa2": [
+      {
+        "id": "gestion",
+        "title": "Devoir de gestion commerciale",
+        "role": "intervenant",
+        "kind": "hold",
+        "speech": "À partir du cas fourni, calcule la marge et le taux de marque. Présente les étapes de ton raisonnement.",
+        "why": "Exercice fictif d’évaluation de la performance commerciale. Les deux indicateurs ne se calculent pas sur la même base.",
+        "subject": "Management de l’activité technico-commerciale",
+        "duration": 5.904,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Devoir de gestion commerciale »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas l’exercice de marge et de taux de marque.",
+          "consequence": "Il aborde la correction sans pouvoir expliquer sa démarche ni identifier l’origine de ses difficultés."
+        }
+      },
+      {
+        "id": "argumentaire",
+        "title": "Préparer un argumentaire",
+        "role": "prof",
+        "kind": "hold",
+        "speech": "Préparez en binôme un argumentaire. Chaque avantage annoncé doit être relié à une caractéristique vérifiée.",
+        "why": "Relier caractéristiques, avantages et besoins prépare une négociation argumentée.",
+        "subject": "Conception et négociation de solutions technico-commerciales",
+        "duration": 6.384,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "preparation",
+          "onMiss": "Préparation mise de côté",
+          "reportLabel": "Préparation non effectuée",
+          "reportDetail": "Préparation non effectuée : « Préparer un argumentaire »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas l’argumentaire avec son binôme.",
+          "consequence": "Pendant le jeu de rôle, il annonce des avantages sans parvenir à les relier aux caractéristiques du produit."
+        }
+      },
+      {
+        "id": "synthese",
+        "title": "Rédiger une courte synthèse",
+        "role": "cge",
+        "kind": "tap",
+        "speech": "",
+        "why": "Structurer une synthèse travaille la compréhension et l’expression écrite.",
+        "subject": "Culture générale et expression",
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Rédiger une courte synthèse »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien laisse la rédaction de la synthèse de côté.",
+          "consequence": "Lors de la mise en commun, il n’a pas de texte à confronter à celui de ses camarades."
+        }
+      },
+      {
+        "id": "relecture",
+        "title": "Relire le travail du groupe",
+        "role": "hugo",
+        "kind": "tap",
+        "speech": "",
+        "why": "Une relecture commune vérifie la cohérence de la production.",
+        "subject": "Travaux de groupe · BTS CCST",
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Relire le travail du groupe »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne participe pas à la relecture du travail collectif.",
+          "consequence": "Des incohérences entre les parties restent dans la version remise."
+        }
+      },
+      {
+        "id": "tableau",
+        "title": "Comparer deux offres techniques",
+        "role": "expert",
+        "kind": "tap",
+        "speech": "",
+        "why": "Comparer avec des critères communs soutient l’analyse technique et commerciale.",
+        "subject": "Expertise technico-commerciale",
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Comparer deux offres techniques »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne compare pas les deux offres techniques.",
+          "consequence": "Il peine ensuite à justifier laquelle répond le mieux au besoin présenté dans le dossier."
+        }
+      }
+    ],
+    "cfa_extra": [
+      {
+        "id": "couts_binome",
+        "title": "Étude de coûts et de marge en binôme",
+        "role": "hugo",
+        "kind": "hold",
+        "speech": "Tiens Adrien, notre étude de coûts et de marge est à rendre en binôme. Je prépare le tableau, tu vérifies les calculs ?",
+        "why": "Prévoir une répartition du travail et une relecture commune dans ce TD de management.",
+        "subject": "Management de l’activité technico-commerciale · Travail en binôme",
+        "duration": 6.144,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "La répartition de la préparation du tableau et de la vérification des calculs n’a pas été organisée."
+        },
+        "reportNarrative": {
+          "missed": "Adrien et son binôme ne se répartissent pas l’étude de coûts.",
+          "consequence": "Le tableau est préparé, mais les calculs ne sont pas vérifiés avant le rendu."
+        }
+      },
+      {
+        "id": "offre_groupe",
+        "title": "Coordonner l’offre commerciale du groupe",
+        "role": "hugo",
+        "kind": "hold",
+        "speech": "Adrien, on se répartit les parties de l’offre commerciale ? Je prends les besoins du client, tu prépares la proposition.",
+        "why": "Coordonner les contributions avant de produire une offre commune.",
+        "subject": "Conception et négociation · Travail de groupe",
+        "duration": 6.288,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Coordonner l’offre commerciale du groupe »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne coordonne pas sa partie de l’offre avec le groupe.",
+          "consequence": "La proposition et l’analyse du besoin ne correspondent pas et doivent être rapprochées au dernier moment."
+        }
+      },
+      {
+        "id": "contrat_cejm",
+        "title": "Analyser une clause du contrat",
+        "role": "cejm",
+        "kind": "hold",
+        "speech": "Pour le prochain cours de CEJM, repérez une obligation du vendeur et une obligation du client dans ce contrat.",
+        "why": "Mobiliser les éléments juridiques d’un contrat à partir d’un document.",
+        "subject": "Culture économique, juridique et managériale",
+        "duration": 5.232,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Analyser une clause du contrat »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne repère pas les obligations des parties dans le contrat.",
+          "consequence": "Pendant la correction de CEJM, ses réponses restent générales et ne s’appuient pas sur les clauses du dossier."
+        }
+      },
+      {
+        "id": "diagnostic_cejm",
+        "title": "Préparer un diagnostic d’entreprise",
+        "role": "cejm",
+        "kind": "hold",
+        "speech": "À partir du dossier, relevez une contrainte économique et expliquez son effet sur la décision de l’entreprise.",
+        "why": "Construire une analyse argumentée, cohérente avec le travail de CEJM.",
+        "subject": "Culture économique, juridique et managériale",
+        "duration": 5.112,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Préparer un diagnostic d’entreprise »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas le diagnostic d’entreprise.",
+          "consequence": "En cours, il peine à relier la contrainte économique du cas à la décision prise par l’entreprise."
+        }
+      },
+      {
+        "id": "oral_anglais",
+        "title": "Préparer une courte présentation en anglais",
+        "role": "anglais",
+        "kind": "hold",
+        "speech": "Pour notre prochain cours d’anglais, prépare une présentation courte de ce produit et de son principal avantage.",
+        "why": "S’exercer à une communication professionnelle en langue étrangère.",
+        "subject": "Anglais professionnel",
+        "duration": 5.64,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "preparation",
+          "onMiss": "Préparation mise de côté",
+          "reportLabel": "Préparation non effectuée",
+          "reportDetail": "Préparation non effectuée : « Préparer une courte présentation en anglais »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas sa courte présentation en anglais.",
+          "consequence": "À l’oral, il décrit le produit avec difficulté et oublie d’en expliquer le principal avantage."
+        }
+      },
+      {
+        "id": "sources_synthese",
+        "title": "Comparer deux documents pour la synthèse",
+        "role": "cge",
+        "kind": "hold",
+        "speech": "Avant de rédiger, repérez ce que les deux documents ont en commun et ce qui les oppose.",
+        "why": "Organiser la synthèse en culture générale et expression.",
+        "subject": "Culture générale et expression",
+        "duration": 4.536,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Comparer deux documents pour la synthèse »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne compare pas les deux documents avant de rédiger.",
+          "consequence": "Sa synthèse juxtapose les idées sans faire ressortir leurs points communs et leurs différences."
+        }
+      },
+      {
+        "id": "comparatif_tech",
+        "title": "Comparer deux solutions techniques",
+        "role": "expert",
+        "kind": "hold",
+        "speech": "Comparez ces deux fiches techniques. Justifiez la solution que vous proposeriez pour le besoin indiqué dans le dossier.",
+        "why": "Relier les caractéristiques d’une solution à un besoin client.",
+        "subject": "Expertise technico-commerciale",
+        "duration": 6.192,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Comparer deux solutions techniques »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas la comparaison des solutions techniques.",
+          "consequence": "Il choisit une solution sans pouvoir expliquer les critères retenus."
+        }
+      },
+      {
+        "id": "veille_tech",
+        "title": "Préparer une veille technique courte",
+        "role": "expert",
+        "kind": "hold",
+        "speech": "Pour notre séance d’expertise technique, relevez une évolution du secteur et gardez la source qui vous permet de la vérifier.",
+        "why": "S’appuyer sur des sources pour une veille technico-commerciale.",
+        "subject": "Expertise technico-commerciale",
+        "duration": 5.88,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Préparer une veille technique courte »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas sa veille technique.",
+          "consequence": "Lors de la présentation, il manque d’exemples récents et de sources pour étayer ses propos."
+        }
+      },
+      {
+        "id": "date_marge",
+        "title": "Noter l’échéance du TD de marge",
+        "role": "intervenant",
+        "kind": "tap",
+        "speech": "Note la date de remise du TD de calcul de marge.",
+        "why": "Anticiper une échéance du module de management.",
+        "subject": "Management de l’activité technico-commerciale",
+        "duration": 0,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "echeance",
+          "onMiss": "Échéance oubliée",
+          "reportLabel": "Date de remise non notée",
+          "reportDetail": "La date de remise du TD de calcul de marge n’a pas été notée."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne note pas l’échéance du TD de marge.",
+          "consequence": "Il réalise tardivement que le tableau est attendu et doit réduire son temps de vérification."
+        }
+      },
+      {
+        "id": "calcul_ht",
+        "title": "Vérifier le passage HT et TTC",
+        "role": "intervenant",
+        "kind": "tap",
+        "speech": "Vérifie le passage du prix hors taxes au prix toutes taxes comprises dans ton exercice.",
+        "why": "Vérifier les bases du calcul commercial dans un exercice de gestion.",
+        "subject": "Management de l’activité technico-commerciale",
+        "duration": 0,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Vérifier le passage HT et TTC »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne vérifie pas le passage du prix HT au prix TTC.",
+          "consequence": "Une erreur se propage dans son exercice et fausse le résultat final."
+        }
+      },
+      {
+        "id": "plan_binome",
+        "title": "Envoyer le plan au binôme",
+        "role": "hugo",
+        "kind": "tap",
+        "speech": "Adrien, envoie-moi le plan de notre étude avant qu’on se répartisse la rédaction.",
+        "why": "S’accorder sur le plan avant la rédaction à deux.",
+        "subject": "Travaux de groupe · BTS CCST",
+        "duration": 0,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "partage",
+          "onMiss": "Partage oublié",
+          "reportLabel": "Éléments non transmis au binôme",
+          "reportDetail": "Le plan de l’étude n’a pas été envoyé au binôme."
+        },
+        "reportNarrative": {
+          "missed": "Adrien n’envoie pas le plan de l’étude à son binôme.",
+          "consequence": "Chacun commence une rédaction différente et une partie du travail doit être réorganisée."
+        }
+      },
+      {
+        "id": "questions_cejm",
+        "title": "Préparer deux questions de CEJM",
+        "role": "cejm",
+        "kind": "tap",
+        "speech": "Prépare deux questions sur le dossier de CEJM que tu souhaites éclaircir en cours.",
+        "why": "Identifier ce qui reste à comprendre.",
+        "subject": "Culture économique, juridique et managériale",
+        "duration": 0,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "preparation",
+          "onMiss": "Préparation mise de côté",
+          "reportLabel": "Préparation non effectuée",
+          "reportDetail": "Préparation non effectuée : « Préparer deux questions de CEJM »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas les questions qu’il voulait poser en CEJM.",
+          "consequence": "Pendant le cours, il oublie ses points de blocage et repart avec des incertitudes."
+        }
+      },
+      {
+        "id": "relecture_anglais",
+        "title": "Relire la présentation en anglais",
+        "role": "anglais",
+        "kind": "tap",
+        "speech": "Relis ta présentation du produit en anglais avant l’oral.",
+        "why": "Préparer une intervention compréhensible et structurée.",
+        "subject": "Anglais professionnel",
+        "duration": 0,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "preparation",
+          "onMiss": "Préparation mise de côté",
+          "reportLabel": "Préparation non effectuée",
+          "reportDetail": "Préparation non effectuée : « Relire la présentation en anglais »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien n’a pas relu sa présentation en anglais.",
+          "consequence": "À l’oral, il perd le fil et peine à expliquer les caractéristiques du produit."
+        }
+      },
+      {
+        "id": "classer_sources",
+        "title": "Classer les sources de la synthèse",
+        "role": "cge",
+        "kind": "tap",
+        "speech": "Garde les références des documents utilisés pour ta synthèse.",
+        "why": "Retrouver et identifier les documents mobilisés.",
+        "subject": "Culture générale et expression",
+        "duration": 0,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Classer les sources de la synthèse »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne classe pas les références utilisées pour la synthèse.",
+          "consequence": "Au moment de justifier une idée, il ne retrouve plus le document sur lequel il s’appuyait."
+        }
+      }
+    ],
+    "catalogue": [
+      {
+        "id": "devis_lenoir",
+        "title": "Devis Lenoir · Identifier les plaquettes",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Le garage Lenoir attend un devis pour quatre jeux de plaquettes. Avec moi, vérifie le véhicule et la référence dans notre catalogue avant de chiffrer.",
+        "why": "Éviter une erreur de référence et faire valider le devis avant envoi.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 8.28,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne vérifie pas les données nécessaires pour identifier les plaquettes du garage Lenoir.",
+          "consequence": "Jacques doit reprendre la recherche avant de pouvoir finaliser le devis."
+        }
+      },
+      {
+        "id": "cat2",
+        "title": "Demander les informations du véhicule",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "Pour l’atelier Bellevue, complète les informations du véhicule avant de chercher la pièce.",
+        "why": "Une désignation de pièce seule ne suffit pas à confirmer sa compatibilité.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 0,
+        "minDay": 0,
+        "maxDay": 1,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne demande pas les informations du véhicule.",
+          "consequence": "La compatibilité de la pièce reste incertaine et le garage doit être recontacté."
+        }
+      },
+      {
+        "id": "besoin_riviere",
+        "title": "Qualifier le besoin · Garage Rivière",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Le garage Rivière cherche un kit d’entretien. Demande le véhicule concerné, l’intervention prévue et son délai, puis reformule le besoin avec moi.",
+        "why": "Qualifier le besoin technique et commercial avant de proposer une offre.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 8.448,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne précise pas le besoin du garage Rivière.",
+          "consequence": "La proposition préparée ne répond pas clairement à la demande du client."
+        }
+      },
+      {
+        "id": "offre_brunet",
+        "title": "Préparer l’offre · Mécanique Brunet",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Prépare le brouillon de l’offre pour Mécanique Brunet et fais-le relire avant envoi.",
+        "why": "Présenter une offre cohérente et sécuriser son premier envoi.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien laisse la préparation de l’offre Brunet de côté.",
+          "consequence": "Le commercial ne dispose pas des éléments attendus pour répondre au garage."
+        }
+      },
+      {
+        "id": "alternatives_pins",
+        "title": "Comparer deux offres · Garage des Pins",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Pour le garage des Pins, compare ces deux références dont la compatibilité est confirmée. Présente le prix, la disponibilité et les différences utiles au client.",
+        "why": "Comparer des solutions vérifiées sans improviser une équivalence technique.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 8.688,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne compare pas les deux offres destinées au garage des Pins.",
+          "consequence": "Il ne peut pas expliquer les écarts de prix et de disponibilité au commercial."
+        }
+      },
+      {
+        "id": "remise_saintroch",
+        "title": "Faire valider la remise · Saint-Roch",
+        "role": "tuteur",
+        "kind": "tap",
+        "speech": "Le garage Saint-Roch demande une remise. Prépare les éléments pour que nous la validions.",
+        "why": "Respecter sa délégation et la politique commerciale.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne fait pas valider la remise envisagée pour Saint-Roch.",
+          "consequence": "L’offre reste en attente, faute de conditions commerciales confirmées."
+        }
+      },
+      {
+        "id": "appel_bellanger",
+        "title": "Écouter la demande · Atelier Bellevue",
+        "role": "client_bellanger",
+        "kind": "hold",
+        "speech": "Bonjour Adrien, c’est Nora Bellanger, de l’atelier Bellevue. Je cherche un kit de distribution et je voudrais vérifier avec vous les informations du véhicule.",
+        "why": "Écouter la demande et transmettre les éléments nécessaires à une identification fiable.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 7.728,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne recueille pas toute la demande de l’atelier Bellevue.",
+          "consequence": "Il prépare une réponse incomplète et doit rappeler le client pour préciser son besoin."
+        }
+      },
+      {
+        "id": "devis_validite",
+        "title": "Vérifier la validité · Auto Service Marchal",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Vérifie la date de validité des prix avant de préparer le devis pour Auto Service Marchal.",
+        "why": "Éviter de confirmer un tarif qui n’est plus valable.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne vérifie pas la validité du devis Marchal.",
+          "consequence": "L’équipe doit contrôler à nouveau le prix et les conditions avant de répondre au client."
+        }
+      },
+      {
+        "id": "argumentaire_fontaine",
+        "title": "Préparer un argumentaire · Atelier Fontaine",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Pour l’atelier Fontaine, prépare deux arguments appuyés sur la fiche du fabricant. On vérifiera ensemble ce qui répond réellement à sa demande.",
+        "why": "Relier les caractéristiques vérifiées à l’usage du client.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 7.536,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas ses arguments pour l’atelier Fontaine.",
+          "consequence": "Pendant l’échange, il peine à relier l’offre au besoin du garage."
+        }
+      },
+      {
+        "id": "conditions_dubois",
+        "title": "Relire les conditions · Garage Dubois",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Contrôle les conditions de paiement et de livraison dans le brouillon destiné au garage Dubois.",
+        "why": "Rendre les conditions commerciales explicites avant validation.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne relit pas les conditions destinées au garage Dubois.",
+          "consequence": "Un point sur la livraison ou le retour reste à clarifier avant l’envoi de l’offre."
+        }
+      },
+      {
+        "id": "objection_belmont",
+        "title": "Travailler une objection · Auto Belmont",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Auto Belmont trouve l’offre trop chère. Prépare une réponse sur la valeur du service et une question pour comprendre son objection, sans promettre de remise.",
+        "why": "Argumenter avant de concéder et rester dans son périmètre.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 8.328,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas de réponse à l’objection du client Belmont.",
+          "consequence": "Lors de l’échange, il reste bloqué et doit solliciter l’appui du commercial."
+        }
+      },
+      {
+        "id": "accessoire_morel",
+        "title": "Vérifier le besoin · Carrosserie Morel",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "Demande à la carrosserie Morel si son intervention nécessite un accessoire associé, sans ajouter de produit d’office.",
+        "why": "Proposer une vente complémentaire uniquement si elle répond au besoin.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne précise pas l’usage attendu par la carrosserie Morel.",
+          "consequence": "L’accessoire proposé risque de ne pas répondre à la demande réelle."
+        }
+      },
+      {
+        "id": "rappel_devis_avelin",
+        "title": "Préparer le rappel · Garage Avelin",
+        "role": "giselle",
+        "kind": "hold",
+        "speech": "Le garage Avelin a une question sur son devis de filtres. Relis le dossier, note ce qui est confirmé et prépare ce qu’il faut vérifier avant de le rappeler.",
+        "why": "Préparer un échange fiable à partir du dossier client.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 7.248,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas le rappel du garage Avelin.",
+          "consequence": "Le client est recontacté sans les éléments nécessaires pour faire avancer sa décision."
+        }
+      },
+      {
+        "id": "offre_trace",
+        "title": "Tracer l’offre · Atelier du Centre",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Enregistre dans le CRM la version du devis envoyée à l’atelier du Centre.",
+        "why": "Conserver une trace de l’offre et éviter les versions contradictoires.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne trace pas l’offre de l’atelier du Centre.",
+          "consequence": "Son collègue ne retrouve pas les conditions proposées lorsqu’il reprend le dossier."
+        }
+      },
+      {
+        "id": "rdv_technique",
+        "title": "Prévoir l’appui technique · Garage Valmont",
+        "role": "tuteur",
+        "kind": "tap",
+        "speech": "Le garage Valmont pose une question technique que tu ne maîtrises pas. Prépare un rendez-vous avec Jacques.",
+        "why": "Savoir mobiliser une personne ressource plutôt qu’improviser.",
+        "subject": "BC01 · Concevoir et négocier",
+        "block": "BC01",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prévoit pas l’appui technique pour le garage Valmont.",
+          "consequence": "Une question spécialisée reste sans réponse pendant le rendez-vous."
+        }
+      }
+    ],
+    "gestion_auto": [
+      {
+        "id": "marge",
+        "title": "Calcul de marge · Garage des Tilleuls",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "À toi de préparer le calcul de marge pour l’offre du garage des Tilleuls. Reprends le prix d’achat et les conditions de vente, puis on vérifie ensemble.",
+        "why": "Évaluer la performance d’une offre avec des données contrôlées.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 7.872,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas le calcul de marge du garage des Tilleuls.",
+          "consequence": "Jacques doit reprendre les données avec lui avant de pouvoir évaluer la proposition."
+        }
+      },
+      {
+        "id": "retour",
+        "title": "Faire le point sur une première commande",
+        "role": "tuteur",
+        "kind": "hold",
+        "speech": "Montre-moi la commande du garage Dubois que tu as préparée. Explique tes vérifications et ce qui te demande encore de l’aide.",
+        "why": "Observer la démarche avant de conclure à l’autonomie.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 6.6,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne fait pas le point sur sa première commande.",
+          "consequence": "Une hésitation dans sa démarche reste sans explication et risque de se reproduire sur la suivante."
+        }
+      },
+      {
+        "id": "tableau_devis",
+        "title": "Mettre à jour le suivi des devis",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Mets à jour les devis acceptés, en attente et refusés dans le tableau d’activité.",
+        "why": "Produire des indicateurs fiables sur la transformation des offres.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne met pas à jour le suivi des devis.",
+          "consequence": "Giselle ne distingue plus les dossiers à relancer de ceux déjà acceptés."
+        }
+      },
+      {
+        "id": "achat_compare",
+        "title": "Comparer deux propositions fournisseurs",
+        "role": "maya",
+        "kind": "hold",
+        "speech": "Compare ces deux propositions fournisseurs : prix, disponibilité, transport et conditions de retour. Prépare ton tableau, je prendrai la décision d’achat.",
+        "why": "Comparer le coût et le service sans engager seul un achat.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 10.248,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne compare pas les propositions fournisseurs.",
+          "consequence": "Maya doit rechercher à nouveau les écarts de prix, de transport et de conditions de retour."
+        }
+      },
+      {
+        "id": "stock_reserve",
+        "title": "Vérifier le stock réservé · Garage des Pins",
+        "role": "gaetan",
+        "kind": "tap",
+        "speech": "Distingue le stock disponible et les pièces déjà réservées avant de renseigner le garage des Pins.",
+        "why": "Ne pas confondre stock physique et quantité réellement disponible.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne vérifie pas le stock déjà réservé.",
+          "consequence": "La disponibilité apparente ne permet pas de confirmer ce qui peut réellement être proposé au garage des Pins."
+        }
+      },
+      {
+        "id": "reception_ecart",
+        "title": "Signaler un écart de réception",
+        "role": "gaetan",
+        "kind": "hold",
+        "speech": "Une référence reçue ne correspond pas au bon de livraison. Note l’écart avec moi et transmets-le aux achats avant de modifier quoi que ce soit.",
+        "why": "Tracer une anomalie et coordonner son traitement.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 7.296,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne signale pas l’écart constaté à la réception.",
+          "consequence": "L’équipe découvre la différence au moment de préparer une commande client."
+        }
+      },
+      {
+        "id": "crm_demande",
+        "title": "Tracer la demande · Auto Service Marchal",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Consigne les faits et le prochain interlocuteur pour la demande d’Auto Service Marchal.",
+        "why": "Assurer une continuité de traitement dans le CRM.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne consigne pas la demande Marchal dans le CRM.",
+          "consequence": "Un collègue reprend le dossier sans connaître les informations déjà données par le client."
+        }
+      },
+      {
+        "id": "priorites_point",
+        "title": "Hiérarchiser deux demandes avec le tuteur",
+        "role": "tuteur",
+        "kind": "hold",
+        "speech": "Tu as un client au comptoir et un devis à préparer. Dis-moi ce qui est urgent, ce qui manque et où tu as besoin d’aide. On organise la suite ensemble.",
+        "why": "Clarifier les priorités et adapter l’accompagnement à la charge réelle.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 9.0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne clarifie pas ses deux demandes avec le tuteur.",
+          "consequence": "Il traite la moins prioritaire pendant que l’autre interlocuteur attend une réponse."
+        }
+      },
+      {
+        "id": "bl_matin",
+        "title": "Classer les bons de livraison du matin",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Classe les bons de livraison validés pour retrouver rapidement celui d’un client.",
+        "why": "Préserver la traçabilité sans transformer le classement en fausse urgence.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne classe pas les bons de livraison du matin.",
+          "consequence": "Lorsqu’un client réclame un justificatif, l’équipe perd du temps à le rechercher."
+        }
+      },
+      {
+        "id": "avoir_dubois",
+        "title": "Préparer un dossier de retour · Dubois",
+        "role": "giselle",
+        "kind": "hold",
+        "speech": "Le garage Dubois signale un retour. Rassemble la référence, le bon de livraison et le motif. Nous vérifierons les conditions avant toute promesse d’avoir.",
+        "why": "Distinguer demande de retour, vérification et décision d’avoir.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 8.328,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne rassemble pas les éléments du retour Dubois.",
+          "consequence": "Le dossier reste en attente, car les informations nécessaires à sa vérification manquent."
+        }
+      },
+      {
+        "id": "suivi_fournisseur",
+        "title": "Relancer une disponibilité fournisseur",
+        "role": "maya",
+        "kind": "tap",
+        "speech": "Prépare une demande de disponibilité au fournisseur pour la commande de l’atelier Bellevue.",
+        "why": "Obtenir une information confirmée avant d’annoncer un délai.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne relance pas le fournisseur sur la disponibilité.",
+          "consequence": "Le client rappelle alors que l’équipe ne dispose toujours pas d’un délai confirmé."
+        }
+      },
+      {
+        "id": "point_maya",
+        "title": "Préparer le point achats et commercial",
+        "role": "maya",
+        "kind": "hold",
+        "speech": "Pour notre point avec le commercial, liste les références en rupture, les commandes concernées et les réponses encore attendues.",
+        "why": "Partager des informations utiles entre achats et vente.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 6.792,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas les références et les réponses attendues pour le point achats.",
+          "consequence": "Maya doit reconstituer les dossiers avant de pouvoir arbitrer avec le commercial."
+        }
+      },
+      {
+        "id": "suivi_marge",
+        "title": "Relever les données du tableau de marge",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Vérifie les sources des chiffres avant d’actualiser le tableau de marge du service.",
+        "why": "Éviter de piloter l’activité à partir de données incertaines.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne relève pas les données du tableau de marge.",
+          "consequence": "Le point commercial s’appuie sur des chiffres qui ne reflètent pas les derniers dossiers."
+        }
+      },
+      {
+        "id": "inventaire_tournee",
+        "title": "Préparer un contrôle de stock accompagné",
+        "role": "gaetan",
+        "kind": "tap",
+        "speech": "Prépare la liste des références à contrôler avec moi, sans modifier seul les quantités dans le logiciel.",
+        "why": "Contribuer à l’organisation du stock dans son périmètre.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas le contrôle de stock accompagné.",
+          "consequence": "Le collègue doit retrouver les références à vérifier, ce qui réduit le temps consacré aux explications."
+        }
+      },
+      {
+        "id": "relai_cfa",
+        "title": "Préparer le relais de livraison du jeudi",
+        "role": "tuteur",
+        "kind": "tap",
+        "speech": "Jeudi tu seras au CFA. Note qui suivra la livraison du garage Rivière et les informations à lui transmettre.",
+        "why": "Anticiper un relais pour que le suivi ne repose pas sur une personne absente.",
+        "subject": "BC02 · Manager l’activité",
+        "block": "BC02",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas le relais pour la livraison du jeudi.",
+          "consequence": "Pendant son absence au CFA, personne n’a tous les éléments pour suivre le dossier."
+        }
+      }
+    ],
+    "developpement_auto": [
+      {
+        "id": "tournee_garages",
+        "title": "Préparer une tournée chez trois garages",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Mardi, tu m’accompagnes chez trois garages. Prépare les fiches clients, les derniers échanges et les questions à poser. Je validerai la tournée avec toi.",
+        "why": "Préparer des visites cohérentes avec le portefeuille et les objectifs.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 8.808,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas les dossiers des trois garages à visiter.",
+          "consequence": "Pendant la tournée, il peine à retrouver les besoins et les échanges précédents."
+        }
+      },
+      {
+        "id": "ciblage_ateliers",
+        "title": "Repérer des ateliers à prospecter",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "Repère des ateliers de réparation dans notre secteur et vérifie les informations avant de les proposer à Jacques.",
+        "why": "Construire un ciblage vérifié, adapté au secteur commercial.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne repère pas les ateliers correspondant à la cible.",
+          "consequence": "Jacques doit reprendre la sélection avant de commencer la prospection."
+        }
+      },
+      {
+        "id": "relance_fontaine",
+        "title": "Préparer la relance · Atelier Fontaine",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "L’atelier Fontaine n’a pas répondu à notre devis. Prépare une relance qui vérifie ses besoins et ses questions, sans présenter la vente comme déjà acquise.",
+        "why": "Relancer de manière utile sans supposer l’accord du client.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 8.328,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas la relance de l’atelier Fontaine.",
+          "consequence": "Il lui manque le motif de contact et les informations utiles pour mener l’échange."
+        }
+      },
+      {
+        "id": "rappels_devis",
+        "title": "Planifier trois rappels de devis",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Planifie les rappels des devis arrivés à échéance et vérifie le dernier échange avant chaque appel.",
+        "why": "Structurer le suivi commercial et éviter les relances inadaptées.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne planifie pas les trois rappels de devis.",
+          "consequence": "Les dossiers restent en attente et les occasions de reprendre contact se décalent."
+        }
+      },
+      {
+        "id": "satisfaction_morel",
+        "title": "Recueillir un retour · Carrosserie Morel",
+        "role": "giselle",
+        "kind": "hold",
+        "speech": "Prépare une question ouverte pour la carrosserie Morel sur sa dernière commande. Nous relirons ton message avant l’envoi.",
+        "why": "Écouter le vécu du client pour identifier une amélioration concrète.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 5.4,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne recueille pas le retour de la carrosserie Morel.",
+          "consequence": "L’équipe ne sait pas si la solution proposée a répondu au besoin du client."
+        }
+      },
+      {
+        "id": "agenda_valmont",
+        "title": "Préparer le rendez-vous · Garage Valmont",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "Vérifie le contact, l’objet du rendez-vous et les informations à emporter pour le garage Valmont.",
+        "why": "Gagner du temps en préparant un rendez-vous ciblé.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas le rendez-vous du garage Valmont.",
+          "consequence": "Le commercial doit préciser l’objectif et retrouver les informations au dernier moment."
+        }
+      },
+      {
+        "id": "appel_morin",
+        "title": "Écouter une réclamation · Garage des Tilleuls",
+        "role": "client_morin",
+        "kind": "hold",
+        "speech": "Bonjour, Fabien Morin du garage des Tilleuls. J’attends toujours une information sur mes disques de frein. Pouvez-vous reprendre le suivi et me rappeler avec une réponse confirmée ?",
+        "why": "Écouter sans interrompre, tracer la demande et vérifier avant de s’engager.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 9.864,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne recueille pas les éléments de la réclamation du garage des Tilleuls.",
+          "consequence": "Le client doit répéter sa demande et l’équipe ne peut pas encore proposer de suite précise."
+        }
+      },
+      {
+        "id": "fiche_nouveau",
+        "title": "Compléter la fiche · Atelier des Acacias",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Complète les coordonnées professionnelles de l’atelier des Acacias à partir des éléments vérifiés.",
+        "why": "Fiabiliser un nouveau dossier client.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne complète pas la fiche de l’atelier des Acacias.",
+          "consequence": "Les coordonnées et le besoin du nouveau contact manquent pour la prochaine prise de contact."
+        }
+      },
+      {
+        "id": "besoins_recurrents",
+        "title": "Repérer un besoin récurrent du portefeuille",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Avec les données du portefeuille, repère une demande qui revient chez plusieurs garages. On étudiera si une offre adaptée mérite d’être préparée.",
+        "why": "Analyser des données client pour proposer une piste de développement.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 7.776,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne relève pas le besoin récurrent observé dans le portefeuille.",
+          "consequence": "L’équipe passe à côté d’un sujet à approfondir lors des prochains échanges clients."
+        }
+      },
+      {
+        "id": "promotion_valider",
+        "title": "Préparer une information promotionnelle",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Prépare un message sur l’offre validée du mois et fais vérifier ses conditions avant diffusion.",
+        "why": "Appliquer la politique commerciale sans inventer d’engagement.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas les éléments de l’information promotionnelle.",
+          "consequence": "Le commercial ne peut pas vérifier son contenu avant sa diffusion."
+        }
+      },
+      {
+        "id": "evenement_pro",
+        "title": "Préparer un accueil de garages professionnels",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Pour la matinée destinée aux garages, prépare une présentation courte de notre service et deux questions pour découvrir leurs attentes.",
+        "why": "Représenter l’activité et recueillir des besoins professionnels.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 6.384,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas les informations pour l’accueil des garages.",
+          "consequence": "L’équipe doit préciser les rôles et les documents à remettre juste avant l’événement."
+        }
+      },
+      {
+        "id": "retour_visite",
+        "title": "Consigner le retour de visite · Garage des Pins",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "Note les besoins évoqués, les engagements confirmés et les suites de la visite du garage des Pins.",
+        "why": "Transformer la visite en actions de suivi traçables.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne consigne pas le retour de visite du garage des Pins.",
+          "consequence": "Les demandes formulées sur place ne sont pas visibles pour les collègues qui assurent le suivi."
+        }
+      },
+      {
+        "id": "demande_perdue",
+        "title": "Analyser un devis non retenu",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "À partir du retour de l’atelier Bellevue, distingue le motif confirmé de refus et tes hypothèses.",
+        "why": "Tirer un enseignement commercial sans inventer les raisons du client.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne recherche pas pourquoi le devis n’a pas été retenu.",
+          "consequence": "L’équipe ne dispose pas de retour pour ajuster ses prochaines propositions."
+        }
+      },
+      {
+        "id": "recap_tournee",
+        "title": "Faire un compte rendu de tournée",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Après les visites, prépare un compte rendu avec les faits, les demandes et les prochaines étapes. On le relit ensemble avant de mettre à jour le portefeuille.",
+        "why": "Réaliser un reporting utile plutôt qu’une simple liste de visites.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 8.088,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne rédige pas le compte rendu de tournée.",
+          "consequence": "Les engagements pris auprès des garages restent dispersés et certaines suites risquent d’être oubliées."
+        }
+      },
+      {
+        "id": "point_reclamations",
+        "title": "Faire remonter un dossier sensible",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Préviens Jacques du dossier sensible de l’atelier du Centre avec les faits déjà vérifiés.",
+        "why": "Coordonner l’équipe autour d’une relation client à préserver.",
+        "subject": "BC03 · Développer la clientèle",
+        "block": "BC03",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne fait pas remonter le dossier sensible.",
+          "consequence": "Le client attend pendant que les personnes pouvant décider d’une suite ne sont pas informées."
+        }
+      }
+    ],
+    "expertise_auto": [
+      {
+        "id": "reference_vin",
+        "title": "Vérifier une référence avec les données véhicule",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Pour le garage Avelin, recherche la référence dans la base avec les données du véhicule et fais confirmer le résultat. Ne conclus pas à partir de la seule photo.",
+        "why": "Fiabiliser l’identification d’une pièce sans promettre une compatibilité non vérifiée.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 8.28,
+        "minDay": 0,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne vérifie pas la référence avec les données du véhicule.",
+          "consequence": "La pièce ne peut pas être proposée avec une compatibilité suffisamment étayée."
+        }
+      },
+      {
+        "id": "fiche_fabricant",
+        "title": "Joindre la documentation fabricant",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "Prépare la documentation de la référence proposée à l’atelier Fontaine, avec sa version à jour.",
+        "why": "Appuyer le conseil sur une documentation traçable.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 0,
+        "minDay": 0,
+        "maxDay": 1,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne joint pas la documentation du fabricant.",
+          "consequence": "Le destinataire ne dispose pas des caractéristiques nécessaires pour vérifier la proposition."
+        }
+      },
+      {
+        "id": "equivalence",
+        "title": "Faire vérifier une proposition d’équivalence",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Le fournisseur propose une autre référence. Rassemble les informations et demande sa validation technique avant de la proposer au garage Saint-Roch.",
+        "why": "Une référence alternative doit être vérifiée avant tout engagement.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 8.04,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne fait pas vérifier l’équivalence envisagée.",
+          "consequence": "La solution de remplacement reste incertaine et ne peut pas être confirmée au client."
+        }
+      },
+      {
+        "id": "lire_restrictions",
+        "title": "Repérer une restriction d’application",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "Relève les restrictions d’application indiquées dans la fiche du produit et transmets-les à Jacques.",
+        "why": "Identifier les limites d’utilisation utiles au conseil.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne repère pas la restriction d’application de la pièce.",
+          "consequence": "La proposition risque de concerner une version de véhicule à laquelle elle ne convient pas."
+        }
+      },
+      {
+        "id": "consigne_retour",
+        "title": "Comprendre la procédure de consigne",
+        "role": "maya",
+        "kind": "hold",
+        "speech": "Pour cette pièce en échange standard, lis avec moi la procédure de reprise de l’ancienne pièce. On vérifiera les conditions avant de les expliquer au client.",
+        "why": "Ne pas généraliser les conditions d’un retour ou d’une consigne.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 8.76,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne reprend pas la procédure de consigne avec son collègue.",
+          "consequence": "Il peine ensuite à expliquer au garage les conditions de reprise de l’ancienne pièce."
+        }
+      },
+      {
+        "id": "fournisseur_sources",
+        "title": "Garder la source d’une donnée technique",
+        "role": "maya",
+        "kind": "tap",
+        "speech": "Conserve la source et la date de l’information technique transmise par le fournisseur.",
+        "why": "Pouvoir retrouver et vérifier l’information utilisée.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne conserve pas la source de la donnée technique.",
+          "consequence": "Un collègue ne peut pas vérifier l’information avant de la transmettre au client."
+        }
+      },
+      {
+        "id": "veille_famille",
+        "title": "Préparer une veille sur une famille de pièces",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Choisis une évolution documentée sur une famille de pièces. Prépare un résumé de ce qu’elle pourrait changer pour nos clients, puis on vérifie tes sources.",
+        "why": "Relier la veille technique à un besoin commercial.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 7.896,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas sa veille sur la famille de pièces.",
+          "consequence": "Il manque d’éléments récents à partager lors du point avec l’équipe."
+        }
+      },
+      {
+        "id": "comparer_catalogues",
+        "title": "Comparer deux informations catalogue",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "Si deux outils donnent des informations différentes, note l’écart et demande une vérification avant de répondre.",
+        "why": "Ne pas arbitrer seul une contradiction technique.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 0,
+        "minDay": 0,
+        "maxDay": 1,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne compare pas les deux informations contradictoires du catalogue.",
+          "consequence": "L’écart reste sans explication et doit être clarifié avant toute réponse au garage."
+        }
+      },
+      {
+        "id": "question_securite",
+        "title": "Orienter une question de sécurité technique",
+        "role": "tuteur",
+        "kind": "tap",
+        "speech": "Le garage Brunet pose une question de sécurité que tu ne sais pas traiter. Identifie l’interlocuteur compétent avant de poursuivre.",
+        "why": "Respecter les limites de ses connaissances et rechercher un appui compétent.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien n’oriente pas la question de sécurité vers le bon interlocuteur.",
+          "consequence": "Le garage attend une réponse que l’apprenti ne peut pas valider seul."
+        }
+      },
+      {
+        "id": "mini_presentation",
+        "title": "Préparer une mini-présentation produit",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Prépare une présentation d’une minute sur cette famille de filtres : fonction, points à vérifier et documentation. Nous la relirons avant de la partager à l’équipe.",
+        "why": "Partager une connaissance technique vérifiée et adaptée au public.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 8.76,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas sa présentation du produit.",
+          "consequence": "Il hésite sur les caractéristiques à mettre en avant lors de son entraînement avec le collègue."
+        }
+      },
+      {
+        "id": "retour_technique",
+        "title": "Décrire un retour technique sans conclure",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Rassemble les observations du garage Rivière et les documents du retour, sans conclure seul à l’origine du problème.",
+        "why": "Distinguer les faits observés d’un diagnostic technique.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne décrit pas les faits du retour technique.",
+          "consequence": "Le spécialiste reçoit un dossier trop imprécis pour commencer son analyse."
+        }
+      },
+      {
+        "id": "stocks_applications",
+        "title": "Classer une demande par famille de pièces",
+        "role": "gaetan",
+        "kind": "tap",
+        "speech": "Classe la demande du garage Valmont dans la bonne famille de pièces pour orienter la recherche avec l’équipe.",
+        "why": "Organiser l’information sans décider seul de la référence.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne classe pas la demande dans la bonne famille de pièces.",
+          "consequence": "La recherche doit être reprise pour orienter le dossier vers les références pertinentes."
+        }
+      },
+      {
+        "id": "reponse_documentee",
+        "title": "Préparer une réponse technique documentée",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "L’atelier Bellevue demande une précision sur une référence. Prépare les éléments du fabricant et note ce qui reste à confirmer avant mon rappel.",
+        "why": "Répondre avec des données vérifiées plutôt qu’avec une supposition.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 7.992,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas les documents appuyant sa réponse technique.",
+          "consequence": "Le commercial doit retrouver les justificatifs avant de répondre au client."
+        }
+      },
+      {
+        "id": "formation_fournisseur",
+        "title": "Préparer une question au fournisseur",
+        "role": "maya",
+        "kind": "tap",
+        "speech": "Prépare une question précise pour la présentation technique du fournisseur et garde sa réponse dans la documentation partagée.",
+        "why": "Utiliser une rencontre fournisseur pour développer ses connaissances.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas sa question au fournisseur.",
+          "consequence": "Il quitte l’échange sans avoir éclairci le point qui le bloquait."
+        }
+      },
+      {
+        "id": "fiche_segment",
+        "title": "Décrire le besoin d’un segment de garages",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "À partir des visites, distingue les besoins documentés des ateliers de carrosserie et ceux de mécanique générale.",
+        "why": "Analyser un segment avant de construire une proposition adaptée.",
+        "subject": "BC04 · Expertise technico-commerciale",
+        "block": "BC04",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne décrit pas le besoin du segment de garages étudié.",
+          "consequence": "La proposition reste générale et manque d’arguments adaptés à cette clientèle."
+        }
+      }
+    ],
+    "cfa_peers": [
+      {
+        "id": "binome_excel_25",
+        "title": "Finaliser le tableau Excel · 25 septembre",
+        "role": "hugo",
+        "kind": "hold",
+        "speech": "Eh Adrien, n’oublie pas : on doit finaliser le tableau Excel de gestion commerciale pour monsieur Dubernet, pour le vingt-cinq septembre. On se répartit les dernières vérifications ?",
+        "subject": "Management de l’activité technico-commerciale",
+        "why": "Coordonner la vérification des formules et le rendu, sans faire le travail à la place de l’autre.",
+        "duration": 8.904,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Le tableau Excel de gestion commerciale à rendre le 25 septembre n’a pas été finalisé."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne finalise pas sa partie du tableau Excel pour le 25 septembre.",
+          "consequence": "Son binôme doit reprendre les vérifications dans l’urgence et le groupe manque de temps pour relire le rendu."
+        }
+      },
+      {
+        "id": "binome_formules",
+        "title": "Vérifier les formules du binôme",
+        "role": "lea",
+        "kind": "hold",
+        "speech": "Adrien, tu peux relire les formules de notre tableau pendant que je vérifie les données ? On compare les résultats avant de rendre le devoir.",
+        "subject": "Management de l’activité technico-commerciale",
+        "why": "Prévoir une relecture croisée pour éviter un tableau non vérifié.",
+        "duration": 7.944,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "La vérification des formules avec le binôme n’a pas été effectuée."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne relit pas les formules du tableau partagé.",
+          "consequence": "Une incohérence de calcul reste dans le travail remis au professeur."
+        }
+      },
+      {
+        "id": "groupe_offre_25",
+        "title": "Se répartir l’offre commerciale du groupe",
+        "role": "hugo",
+        "kind": "hold",
+        "speech": "Pour notre offre commerciale à rendre vendredi, je prépare les besoins du garage et tu prends le chiffrage ? On doit encore faire valider notre plan par madame Leroy.",
+        "subject": "Conception et négociation",
+        "why": "Organiser les contributions et une validation du plan.",
+        "duration": 7.944,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Les parties de l’offre commerciale à rendre vendredi n’ont pas été réparties."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne se répartit pas le chiffrage de l’offre avec le groupe.",
+          "consequence": "Une partie du dossier reste incomplète à l’approche du rendu de vendredi."
+        }
+      },
+      {
+        "id": "binome_cejm",
+        "title": "Préparer les arguments de CEJM",
+        "role": "lea",
+        "kind": "hold",
+        "speech": "Adrien, pour l’étude de contrat, garde les passages qui justifient tes réponses. Je prépare les miens et on confronte nos arguments avant de rédiger.",
+        "subject": "CEJM",
+        "why": "Argumenter à partir des documents, plutôt que juxtaposer des réponses.",
+        "duration": 8.976,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Préparer les arguments de CEJM »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas les passages du contrat qui justifient ses réponses.",
+          "consequence": "Son binôme ne peut pas confronter les arguments avant la rédaction commune."
+        }
+      },
+      {
+        "id": "oral_anglais_binome",
+        "title": "Répéter l’oral d’anglais avec Hugo",
+        "role": "hugo",
+        "kind": "hold",
+        "speech": "On se fait une répétition de notre présentation en anglais ? Chacun présente son produit, et l’autre note les points à clarifier avant le cours de monsieur Morel.",
+        "subject": "Anglais professionnel",
+        "why": "Prévoir une répétition utile, dans un créneau compatible avec les autres obligations.",
+        "duration": 7.728,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "preparation",
+          "onMiss": "Préparation mise de côté",
+          "reportLabel": "Préparation non effectuée",
+          "reportDetail": "Préparation non effectuée : « Répéter l’oral d’anglais avec Hugo »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne répète pas son oral avec Hugo.",
+          "consequence": "Le jour de la présentation, il découvre trop tard les passages qui manquent de clarté."
+        }
+      },
+      {
+        "id": "sources_groupe",
+        "title": "Partager les sources de la veille",
+        "role": "lea",
+        "kind": "hold",
+        "speech": "Envoie-moi les liens et les dates de tes sources pour notre veille technique. Je fais pareil, comme ça on pourra vérifier ce qu’on présente à monsieur Dupuis.",
+        "subject": "Expertise technico-commerciale",
+        "why": "Garder des sources vérifiables dans un travail collectif.",
+        "duration": 8.664,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "partage",
+          "onMiss": "Partage oublié",
+          "reportLabel": "Éléments non transmis au binôme",
+          "reportDetail": "Les liens et les dates des sources de veille n’ont pas été transmis au groupe."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne transmet pas les liens et les dates de ses sources de veille.",
+          "consequence": "Ses camarades ne peuvent pas vérifier les informations avant la présentation."
+        }
+      },
+      {
+        "id": "synthese_binome",
+        "title": "Comparer le plan de synthèse",
+        "role": "lea",
+        "kind": "hold",
+        "speech": "Adrien, comparons nos deux plans avant de rédiger la synthèse. Il faut faire ressortir les liens entre les documents, pas seulement les résumer l’un après l’autre.",
+        "subject": "Culture générale et expression",
+        "why": "Structurer le travail avant la rédaction.",
+        "duration": 8.928,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Comparer le plan de synthèse »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne compare pas son plan avec celui du binôme.",
+          "consequence": "Les documents sont résumés séparément au lieu d’être mis en relation."
+        }
+      },
+      {
+        "id": "rdv_groupe",
+        "title": "Noter le créneau de travail du groupe",
+        "role": "hugo",
+        "kind": "tap",
+        "speech": "Note le créneau convenu pour relire l’offre commerciale avec le groupe.",
+        "subject": "Conception et négociation",
+        "why": "Organiser le collectif sans empiler des rendez-vous non concertés.",
+        "duration": 0,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "creneau",
+          "onMiss": "Créneau oublié",
+          "reportLabel": "Créneau de groupe non noté",
+          "reportDetail": "Le créneau convenu pour relire l’offre commerciale n’a pas été noté."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne note pas le créneau convenu avec le groupe.",
+          "consequence": "Ses camarades l’attendent et la relecture collective doit être écourtée ou reportée."
+        }
+      },
+      {
+        "id": "envoyer_binome",
+        "title": "Transmettre les données vérifiées au binôme",
+        "role": "lea",
+        "kind": "tap",
+        "speech": "Envoie à ton binôme les données vérifiées du tableau de gestion avant la relecture.",
+        "subject": "Management de l’activité technico-commerciale",
+        "why": "Partager une version fiable du travail collectif.",
+        "duration": 0,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "partage",
+          "onMiss": "Partage oublié",
+          "reportLabel": "Éléments non transmis au binôme",
+          "reportDetail": "Les données vérifiées du tableau de gestion n’ont pas été transmises au binôme."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne transmet pas les données vérifiées à son binôme.",
+          "consequence": "Le tableau collectif reste incomplet et la relecture commence avec une version dépassée."
+        }
+      },
+      {
+        "id": "sami_excel",
+        "title": "Se répartir le tableau de gestion commerciale",
+        "role": "sami",
+        "speech": "Eh Adrien, pour le tableau de monsieur Dubernet, je saisis les données et tu vérifies les formules ? On garde un moment pour comparer nos résultats avant le vingt-cinq septembre.",
+        "subject": "Management de l’activité technico-commerciale",
+        "why": "Répartir le travail et prévoir une relecture avant le rendu.",
+        "kind": "hold",
+        "duration": 8.976,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Se répartir le tableau de gestion commerciale »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien et Sami ne se répartissent pas la saisie et la vérification du tableau.",
+          "consequence": "Les mêmes cellules sont travaillées deux fois tandis que certaines formules restent sans contrôle."
+        }
+      },
+      {
+        "id": "ines_contrat",
+        "title": "Relire les clauses du contrat en binôme",
+        "role": "ines",
+        "speech": "Adrien, j’ai préparé les parties du contrat pour madame Leroy. Tu peux relire le prix et la livraison ? On met nos questions en commun avant le prochain cours.",
+        "subject": "Conception et négociation de solutions technico-commerciales",
+        "why": "Construire un projet de contrat dans un exercice, puis confronter les questions.",
+        "kind": "hold",
+        "duration": 9.336,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Relire les clauses du contrat en binôme »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne relit pas les clauses préparées par Inès.",
+          "consequence": "Les questions sur le prix et la livraison ne sont pas mises en commun avant le cours."
+        }
+      },
+      {
+        "id": "hugo_voix_offre",
+        "title": "Assembler l’offre commerciale du groupe",
+        "role": "hugo",
+        "speech": "Salut Adrien ! J’ai terminé la partie besoins du client. Tu avances sur la proposition ? On assemble nos pages ce soir et on vérifie qu’on raconte la même chose.",
+        "subject": "Conception et négociation de solutions technico-commerciales",
+        "why": "Coordonner les contributions du groupe, sans faire le travail à la place d’un camarade.",
+        "kind": "hold",
+        "duration": 9.48,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Assembler l’offre commerciale du groupe »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne transmet pas sa proposition pour l’offre du groupe.",
+          "consequence": "Hugo ne peut pas assembler un dossier cohérent avec l’analyse du besoin client."
+        }
+      },
+      {
+        "id": "lea_oral_anglais",
+        "title": "Répéter la présentation produit en anglais",
+        "role": "lea",
+        "speech": "Adrien, on répète notre présentation en anglais à la pause ? Je joue le client et je te pose deux questions sur la fiche produit. Après, on échange les rôles.",
+        "subject": "Anglais professionnel",
+        "why": "Préparer un entraînement réciproque et argumenté.",
+        "kind": "hold",
+        "duration": 10.656,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "preparation",
+          "onMiss": "Préparation mise de côté",
+          "reportLabel": "Préparation non effectuée",
+          "reportDetail": "Préparation non effectuée : « Répéter la présentation produit en anglais »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne répète pas la présentation du produit avec Léa.",
+          "consequence": "À l’oral, il peine à répondre aux questions sur la fiche technique."
+        }
+      },
+      {
+        "id": "sami_marge",
+        "title": "Comparer marge et taux de marque",
+        "role": "sami",
+        "speech": "Adrien, nos deux taux ne donnent pas le même résultat. On reprend chacun notre base de calcul et on compare, avant d’envoyer le devoir de gestion.",
+        "subject": "Management de l’activité technico-commerciale",
+        "why": "Vérifier les bases de calcul au lieu de recopier un résultat.",
+        "kind": "hold",
+        "duration": 7.704,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Comparer marge et taux de marque »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne reprend pas sa base de calcul avec Sami.",
+          "consequence": "Le désaccord sur la marge et le taux de marque reste sans explication dans le devoir."
+        }
+      },
+      {
+        "id": "ines_cejm",
+        "title": "Préparer l’étude de cas de CEJM",
+        "role": "ines",
+        "speech": "Tu as regardé le cas de madame Benali, Adrien ? Je repère les faits et tu cherches la règle dans les documents. Ensuite, on prépare chacun notre réponse.",
+        "subject": "Culture économique, juridique et managériale",
+        "why": "S’entraider à analyser les documents tout en produisant sa propre réponse.",
+        "kind": "hold",
+        "duration": 9.864,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Préparer l’étude de cas de CEJM »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas la partie de l’étude de cas convenue avec Inès.",
+          "consequence": "Lors de la mise en commun, les faits et les règles à mobiliser ne sont pas rapprochés."
+        }
+      },
+      {
+        "id": "hugo_sources",
+        "title": "Vérifier les sources d’une fiche technique",
+        "role": "hugo",
+        "speech": "Adrien, pour la fiche de monsieur Dupuis, on garde la documentation du fabricant. Si une caractéristique manque, on la signale au lieu de l’inventer.",
+        "subject": "Expertise technico-commerciale",
+        "why": "Utiliser une documentation vérifiée et signaler les limites de l’information.",
+        "kind": "hold",
+        "duration": 7.752,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "devoir",
+          "onMiss": "Devoir laissé de côté",
+          "reportLabel": "Devoir non réalisé",
+          "reportDetail": "Devoir non réalisé : « Vérifier les sources d’une fiche technique »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne vérifie pas les sources de la fiche technique.",
+          "consequence": "Une caractéristique insuffisamment étayée reste dans le dossier destiné au professeur."
+        }
+      },
+      {
+        "id": "lea_argumentaire",
+        "title": "Tester l’argumentaire en binôme",
+        "role": "lea",
+        "speech": "Pour le jeu de rôle de madame Leroy, tu veux qu’on teste notre argumentaire ? Je te donne une objection client et tu essaies de répondre avec une caractéristique vérifiée.",
+        "subject": "Conception et négociation de solutions technico-commerciales",
+        "why": "S’entraîner à relier besoin, caractéristique et bénéfice client.",
+        "kind": "hold",
+        "duration": 9.504,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "preparation",
+          "onMiss": "Préparation mise de côté",
+          "reportLabel": "Préparation non effectuée",
+          "reportDetail": "Préparation non effectuée : « Tester l’argumentaire en binôme »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne teste pas son argumentaire avec Léa.",
+          "consequence": "Pendant le jeu de rôle, il peine à répondre à une objection avec une caractéristique vérifiée."
+        }
+      },
+      {
+        "id": "sami_creneau",
+        "title": "Fixer un créneau pour le travail de groupe",
+        "role": "sami",
+        "speech": "Adrien, notre réunion de groupe tombe pendant ta tournée. On décale le créneau ? Dis-nous quand tu es disponible pour qu’on puisse avancer ensemble.",
+        "subject": "Organisation du travail de groupe",
+        "why": "Coordonner les disponibilités entre entreprise et formation.",
+        "kind": "hold",
+        "duration": 8.16,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Le nouveau créneau du groupe, à ajuster avec la tournée, n’a pas été fixé."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne propose pas de nouveau créneau compatible avec sa tournée.",
+          "consequence": "Le groupe attend sa réponse et ne peut pas organiser la séance de travail."
+        }
+      },
+      {
+        "id": "ines_synthese",
+        "title": "Organiser une relecture de synthèse",
+        "role": "ines",
+        "speech": "Adrien, pour madame Perrin, on peut comparer nos plans de synthèse ? Chacun garde son texte, mais on vérifie qu’on a bien croisé les deux documents.",
+        "subject": "Culture générale et expression",
+        "why": "Comparer la méthode sans partager une copie à recopier.",
+        "kind": "hold",
+        "duration": 8.784,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "coordination",
+          "onMiss": "Groupe en attente",
+          "reportLabel": "Coordination du groupe non réalisée",
+          "reportDetail": "Coordination du groupe non réalisée : « Organiser une relecture de synthèse »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne participe pas à la relecture croisée proposée par Inès.",
+          "consequence": "Il ne repère pas que son texte juxtapose les documents sans suffisamment les relier."
+        }
+      },
+      {
+        "id": "hugo_depot",
+        "title": "Vérifier le dépôt du dossier du groupe",
+        "role": "hugo",
+        "speech": "Adrien, avant de déposer notre dossier, on vérifie la dernière version et les noms des fichiers ? Je fais le dépôt et je vous envoie la confirmation.",
+        "subject": "Conception et négociation de solutions technico-commerciales",
+        "why": "Désigner un responsable du dépôt et vérifier le rendu partagé.",
+        "kind": "hold",
+        "duration": 7.416,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "rendu",
+          "onMiss": "Vérification oubliée",
+          "reportLabel": "Dépôt non vérifié",
+          "reportDetail": "La vérification de la version et des noms de fichiers avant le dépôt du dossier n’a pas été effectuée."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne vérifie pas la dernière version du dossier avec Hugo.",
+          "consequence": "Le groupe risque de déposer un fichier incomplet ou une version dépassée."
+        }
+      },
+      {
+        "id": "lea_besoins",
+        "title": "Préparer les questions de découverte client",
+        "role": "lea",
+        "speech": "Pour notre étude client, j’ai rédigé quatre questions de découverte. Tu peux vérifier qu’elles sont ouvertes ? On choisira ensuite celles qui nous aident vraiment à comprendre le besoin.",
+        "subject": "Développement de la clientèle et de la relation client",
+        "why": "Évaluer la pertinence des questions avant un entretien simulé.",
+        "kind": "hold",
+        "duration": 11.088,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "learningFeedback": {
+          "category": "preparation",
+          "onMiss": "Préparation mise de côté",
+          "reportLabel": "Préparation non effectuée",
+          "reportDetail": "Préparation non effectuée : « Préparer les questions de découverte client »."
+        },
+        "reportNarrative": {
+          "missed": "Adrien ne relit pas les questions de découverte préparées par Léa.",
+          "consequence": "Certaines questions restent trop fermées pour faire préciser le besoin du client dans l’étude."
+        }
+      }
+    ],
+    "integration_services": [
+      {
+        "id": "thierry_reperes",
+        "title": "Retrouver les repères de Thierry à l’accueil",
+        "role": "thierry",
+        "kind": "hold",
+        "speech": "Adrien, tu te souviens de notre découverte de l’accueil ? Repère dans l’annuaire qui joindre pour une demande de pièce et pour un retrait de commande.",
+        "why": "Réactiver la découverte de l’accueil sans modifier la date du parcours.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 7.632,
+        "minDay": 0,
+        "maxDay": 1,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne reprend pas les repères donnés par Thierry à l’accueil.",
+          "consequence": "Lorsqu’une demande arrive, il hésite sur la personne vers laquelle l’orienter."
+        }
+      },
+      {
+        "id": "thierry_observer",
+        "title": "Observer l’orientation d’un client",
+        "role": "thierry",
+        "kind": "hold",
+        "speech": "Viens écouter cet échange avec moi. Note les informations que je demande au client avant de l’orienter vers le service commercial.",
+        "why": "Observer l’accueil et le lien entre services avant de traiter une demande seul.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 6.912,
+        "minDay": 0,
+        "maxDay": 1,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prend pas le temps d’observer l’orientation d’un client.",
+          "consequence": "Il ne sait pas encore quelles informations recueillir avant de passer le relais."
+        }
+      },
+      {
+        "id": "jacques_familles",
+        "title": "Découvrir trois familles de pièces",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "On reprend ensemble le catalogue. Pour ces trois familles de pièces, retrouve leur usage et la documentation qui permet de vérifier une référence.",
+        "why": "Découverte du catalogue prévue les 15 et 16 septembre.",
+        "block": "BC04",
+        "subject": "Expertise technico-commerciale",
+        "duration": 7.92,
+        "minDay": 0,
+        "maxDay": 1,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne reprend pas les trois familles de pièces avec Jacques.",
+          "consequence": "Il peine à classer une nouvelle demande et sollicite de nouveau son collègue."
+        }
+      },
+      {
+        "id": "jacques_comparer",
+        "title": "Comparer deux fiches de filtre",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Observe ces deux fiches de filtre. Relève les différences et les informations du véhicule qu’il faudra vérifier avant de conseiller un client.",
+        "why": "Une première observation technique peut précéder une mise en pratique.",
+        "block": "BC04",
+        "subject": "Expertise technico-commerciale",
+        "duration": 7.368,
+        "minDay": 0,
+        "maxDay": 1,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne compare pas les deux fiches de filtre.",
+          "consequence": "Il ne repère pas la différence qui justifie de faire vérifier la référence."
+        }
+      },
+      {
+        "id": "giselle_crm_contact",
+        "title": "Créer un contact dans le CRM avec Giselle",
+        "role": "giselle",
+        "kind": "hold",
+        "speech": "Ouvre la fiche du garage Valmont avec moi. Vérifie d’abord les doublons, puis ajoute le contact et sa fonction. Je relis ta saisie avant de valider.",
+        "why": "Prise en main accompagnée des outils commerciaux à partir du 21 septembre.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 7.68,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne reprend pas la création de contact avec Giselle.",
+          "consequence": "Lors de son prochain essai, il hésite sur les champs à renseigner dans le CRM."
+        }
+      },
+      {
+        "id": "giselle_crm_echange",
+        "title": "Consigner un échange client dans le CRM",
+        "role": "giselle",
+        "kind": "hold",
+        "speech": "Après cet appel, note le besoin du garage du Canal et la prochaine action dans le CRM. Garde une formulation factuelle, puis montre-moi la fiche.",
+        "why": "Tracer un échange et organiser la suite avec validation de Giselle.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 7.632,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne consigne pas l’échange client dans le CRM.",
+          "consequence": "Giselle reprend le dossier sans connaître la demande ni les engagements déjà évoqués."
+        }
+      },
+      {
+        "id": "giselle_commande_guidee",
+        "title": "Préparer une première commande avec Giselle",
+        "role": "giselle",
+        "kind": "hold",
+        "speech": "Prépare la commande de l’atelier des Acacias à partir du devis validé. Vérifie les références, les quantités et l’adresse. On contrôle ensemble avant l’envoi.",
+        "why": "Première commande accompagnée, cohérente avec le 21 septembre.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 8.424,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas la première commande avec Giselle.",
+          "consequence": "Les références et les conditions doivent être reprises ensemble avant la validation."
+        }
+      },
+      {
+        "id": "giselle_crm_relance",
+        "title": "Programmer une relance dans le CRM",
+        "role": "giselle",
+        "kind": "hold",
+        "speech": "Le garage Saint-Roch n’a pas répondu au devis. Prépare la relance dans le CRM, vérifie le dernier échange et propose une date. Je te confirme le créneau.",
+        "why": "Apprendre à planifier une relance client.",
+        "block": "BC03",
+        "subject": "Développer la clientèle",
+        "duration": 8.064,
+        "minDay": 4,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne programme pas la relance dans le CRM.",
+          "consequence": "Aucun rappel ne signale à l’équipe qu’un client attend une reprise de contact."
+        }
+      },
+      {
+        "id": "giselle_tournee",
+        "title": "Préparer une visite terrain avec Giselle",
+        "role": "giselle",
+        "kind": "hold",
+        "speech": "Pour la visite de l’atelier des Rives, prépare la fiche client et les derniers achats. Tu m’accompagneras pour observer, puis on fera le compte rendu ensemble.",
+        "why": "Variante de prospection accompagnée à intégrer à la journée du 22 si retenue.",
+        "block": "BC03",
+        "subject": "Développer la clientèle",
+        "duration": 7.272,
+        "minDay": 3,
+        "maxDay": 3,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas la visite terrain avec Giselle.",
+          "consequence": "Il manque d’informations pour participer à la découverte du besoin sur place."
+        }
+      },
+      {
+        "id": "jacques_tournee_observer",
+        "title": "Observer une prospection terrain avec Jacques",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Chez le garage du Parc, écoute comment je présente notre offre et comment je découvre ses besoins. Note deux questions utiles. On en reparle après la visite.",
+        "why": "Premières prospections avec Jacques, prévues le 22 septembre.",
+        "block": "BC03",
+        "subject": "Développer la clientèle",
+        "duration": 8.784,
+        "minDay": 3,
+        "maxDay": 3,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne reprend pas les points à observer pendant la prospection avec Jacques.",
+          "consequence": "Il revient de la visite avec peu d’éléments pour expliquer la démarche commerciale."
+        }
+      },
+      {
+        "id": "prospection_autonomie_cadree",
+        "title": "Préparer seul un premier appel de prospection",
+        "role": "jacques",
+        "kind": "hold",
+        "speech": "Tu peux préparer seul l’appel de l’atelier Rivoli avec la trame validée. Présente ton objectif et les questions à poser. Je reste disponible avant que tu appelles.",
+        "why": "Autonomie limitée à une préparation déjà expliquée, sans engagement commercial.",
+        "block": "BC03",
+        "subject": "Développer la clientèle",
+        "duration": 9.336,
+        "minDay": 3,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas son premier appel dans le cadre convenu.",
+          "consequence": "Il reste hésitant sur l’objectif et doit refaire le point avec le commercial avant d’appeler."
+        }
+      },
+      {
+        "id": "giselle_transfert",
+        "title": "Passer le relais avant le CFA",
+        "role": "giselle",
+        "kind": "hold",
+        "speech": "Avant ton départ au CFA, mets à jour les dossiers en cours. Pour la livraison du garage Mercier, indique qui reprend le suivi jeudi et préviens le client.",
+        "why": "Organiser un relais explicite avant les jours au CFA.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 7.632,
+        "minDay": 4,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne transmet pas son dossier avant de partir au CFA.",
+          "consequence": "Son collègue doit reconstituer les échanges pour répondre au client pendant son absence."
+        }
+      },
+      {
+        "id": "maya_decouverte",
+        "title": "Comprendre le lien avec les achats",
+        "role": "maya",
+        "kind": "hold",
+        "speech": "Pour cette référence indisponible, viens voir comment je contacte le fournisseur. Relève les informations à transmettre et les délais à faire confirmer.",
+        "why": "Découvrir un service support à partir d’un cas commercial simple.",
+        "block": "BC04",
+        "subject": "Expertise technico-commerciale",
+        "duration": 8.616,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne reprend pas avec Maya le lien entre indisponibilité et demande fournisseur.",
+          "consequence": "Il ne sait pas quelles informations transmettre lorsqu’un client demande un délai."
+        }
+      },
+      {
+        "id": "gaetan_circuit",
+        "title": "Suivre le circuit d’une commande",
+        "role": "gaetan",
+        "kind": "hold",
+        "speech": "Suis avec moi la commande du garage de la Gare, de la préparation au départ transporteur. Note à quel moment le commercial peut confirmer l’expédition.",
+        "why": "Observer le lien commercial-logistique sans annoncer un délai non confirmé.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 7.896,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne suit pas le circuit de commande avec Gaëtan.",
+          "consequence": "Il peine à identifier l’étape à vérifier lorsqu’une livraison est attendue."
+        }
+      },
+      {
+        "id": "adele_facture",
+        "title": "Découvrir le rapprochement commande-facture",
+        "role": "adele",
+        "kind": "hold",
+        "speech": "Compare cette facture avec la commande et le bon de livraison. Signale-moi les écarts que tu repères. Je m’occupe de la correction et de sa validation.",
+        "why": "Observer les pièces administratives sans attribuer une autonomie comptable prématurée.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 7.32,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne reprend pas le rapprochement commande-facture avec Adèle.",
+          "consequence": "Il ne repère pas les références à comparer lorsqu’un écart lui est présenté."
+        }
+      },
+      {
+        "id": "nicolas_point_integration",
+        "title": "Préparer une question sur son intégration",
+        "role": "nicolas",
+        "kind": "hold",
+        "speech": "Avant le point avec ton tuteur, note ce qui t’aide à apprendre et ce qui reste difficile. Si le rythme te pèse, c’est aussi le moment de le dire.",
+        "why": "Préparer le jalon de suivi des missions du 23 septembre.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 8.016,
+        "minDay": 4,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas sa question sur son intégration.",
+          "consequence": "Le point avec Nicolas passe sans que la difficulté qui le préoccupait soit abordée."
+        }
+      },
+      {
+        "id": "crm_doublon",
+        "title": "Vérifier un doublon avant de créer un client",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Cherche si le garage des Peupliers existe déjà dans le CRM avant de créer sa fiche.",
+        "why": "Éviter deux fiches pour un même client.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne vérifie pas si le client existe déjà dans le CRM.",
+          "consequence": "Deux fiches peuvent se retrouver avec des échanges répartis entre elles."
+        }
+      },
+      {
+        "id": "crm_historique",
+        "title": "Relire l’historique avant une relance",
+        "role": "giselle",
+        "kind": "tap",
+        "speech": "Consulte le dernier échange du garage Saint-Louis avant de préparer sa relance.",
+        "why": "Adapter le contact à l’avancement du dossier.",
+        "block": "BC03",
+        "subject": "Développer la clientèle",
+        "duration": 0,
+        "minDay": 4,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne relit pas l’historique avant de préparer la relance.",
+          "consequence": "Il risque de demander une information déjà donnée ou d’ignorer un engagement pris par un collègue."
+        }
+      },
+      {
+        "id": "tournee_docs",
+        "title": "Préparer les documents de visite avec Jacques",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "Rassemble la documentation des références demandées pour notre visite de prospection.",
+        "why": "Préparation de terrain avec un commercial.",
+        "block": "BC03",
+        "subject": "Développer la clientèle",
+        "duration": 0,
+        "minDay": 3,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas les documents de visite avec Jacques.",
+          "consequence": "Le commercial doit retrouver les informations avant de partir chez les garages."
+        }
+      },
+      {
+        "id": "prospect_recherche",
+        "title": "Qualifier seul une liste de prospects validée",
+        "role": "jacques",
+        "kind": "tap",
+        "speech": "Sur la liste que nous avons validée, vérifie les coordonnées de trois ateliers et note tes sources.",
+        "why": "Recherche simple en autonomie dans un périmètre défini.",
+        "block": "BC03",
+        "subject": "Développer la clientèle",
+        "duration": 0,
+        "minDay": 3,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne qualifie pas la liste de prospects validée.",
+          "consequence": "Le commercial doit reprendre les coordonnées et les critères avant de préparer les contacts."
+        }
+      },
+      {
+        "id": "accueil_relais",
+        "title": "Retrouver le bon relais à l’accueil",
+        "role": "thierry",
+        "kind": "tap",
+        "speech": "Retrouve à qui transmettre une demande de retrait avant de rappeler le client.",
+        "why": "Réactiver les repères de l’accueil.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 0,
+        "minDay": 0,
+        "maxDay": 1,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne retrouve pas le bon relais pour la demande reçue à l’accueil.",
+          "consequence": "Le client est réorienté plusieurs fois avant de joindre la personne concernée."
+        }
+      },
+      {
+        "id": "achat_question",
+        "title": "Préparer une question au service achats",
+        "role": "maya",
+        "kind": "tap",
+        "speech": "Note les informations manquantes sur le réapprovisionnement avant de venir me voir.",
+        "why": "Comprendre les échanges avec les fonctions support.",
+        "block": "BC04",
+        "subject": "Expertise technico-commerciale",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne prépare pas sa question au service achats.",
+          "consequence": "L’échange se termine sans qu’il ait compris le point de fonctionnement qui lui manquait."
+        }
+      },
+      {
+        "id": "logistique_bl",
+        "title": "Retrouver le bon de livraison avec Gaëtan",
+        "role": "gaetan",
+        "kind": "tap",
+        "speech": "Repère le bon de livraison de l’atelier des Saules dans le dossier partagé.",
+        "why": "Retrouver une pièce du suivi de commande.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "delay",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne retrouve pas le bon de livraison avec Gaëtan.",
+          "consequence": "Le suivi de la commande reste bloqué sur une information que le document devait confirmer."
+        }
+      },
+      {
+        "id": "compta_reference",
+        "title": "Relever la référence d’une facture",
+        "role": "adele",
+        "kind": "tap",
+        "speech": "Note le numéro de facture avant de me transmettre la demande du garage des Ormes.",
+        "why": "Transmettre une demande administrative exploitable.",
+        "block": "BC02",
+        "subject": "Organiser et suivre l’activité",
+        "duration": 0,
+        "minDay": 2,
+        "missType": "clarify",
+        "missLabel": "Mission non traitée",
+        "reportNarrative": {
+          "missed": "Adrien ne relève pas la référence de la facture.",
+          "consequence": "Adèle doit lui demander de retrouver le document avant de pouvoir examiner le dossier."
+        }
+      }
+    ]
+  },
+  "traps": [
+    {
+      "id": "trap1",
+      "title": "Inventer une caractéristique",
+      "role": "jacques",
+      "kind": "trap",
+      "speech": "",
+      "why": "Une information technique doit être vérifiée. En cas de doute, demander un appui.",
+      "subject": "",
+      "reportNarrative": {
+        "action": "Adrien reprend une caractéristique technique sans l’avoir vérifiée.",
+        "consequence": "Le client peut choisir une pièce sur une information inexacte, et le commercial doit reprendre la proposition."
+      }
+    },
+    {
+      "id": "trap2",
+      "title": "Promettre un délai non vérifié",
+      "role": "gaetan",
+      "kind": "trap",
+      "speech": "",
+      "why": "Un délai annoncé doit être confirmé avec les interlocuteurs concernés.",
+      "subject": "",
+      "reportNarrative": {
+        "action": "Adrien annonce un délai sans confirmation.",
+        "consequence": "Si la pièce n’arrive pas à la date promise, le garage doit revoir son organisation et rappeler l’équipe."
+      }
+    },
+    {
+      "id": "trap3",
+      "title": "Signer le contrat à la place du client",
+      "role": "prof",
+      "kind": "trap",
+      "speech": "",
+      "why": "Un travail sur un contrat ne donne pas le pouvoir de signer au nom d’autrui.",
+      "subject": "",
+      "reportNarrative": {
+        "action": "Adrien signe à la place du client.",
+        "consequence": "Le dossier comporte une signature qui n’émane pas de son auteur et doit être signalé au responsable pour être repris."
+      }
+    },
+    {
+      "id": "trap4",
+      "title": "Recopier sans citer la source",
+      "role": "intervenant",
+      "kind": "trap",
+      "speech": "",
+      "why": "Le travail demandé doit être compris et les sources utilisées doivent être identifiées.",
+      "subject": "",
+      "reportNarrative": {
+        "action": "Adrien reprend un contenu sans en indiquer la source.",
+        "consequence": "Il ne peut pas justifier les informations présentées et son travail doit être repris."
+      }
+    },
+    {
+      "id": "trap5",
+      "title": "Valider une commande sans contrôle",
+      "role": "giselle",
+      "kind": "trap",
+      "speech": "",
+      "why": "Les premières commandes demandent une vérification des références, quantités et conditions.",
+      "subject": "",
+      "reportNarrative": {
+        "action": "Adrien valide la commande sans les vérifications prévues.",
+        "consequence": "Une référence ou une quantité incorrecte peut partir dans le circuit de préparation."
+      }
+    },
+    {
+      "id": "trap6",
+      "title": "Accorder seul une remise non autorisée",
+      "role": "jacques",
+      "kind": "trap",
+      "speech": "",
+      "why": "Une remise doit respecter la politique commerciale et les délégations prévues.",
+      "subject": "",
+      "reportNarrative": {
+        "action": "Adrien accorde une remise en dehors de sa délégation.",
+        "consequence": "Le commercial doit reprendre un engagement qui n’a pas été autorisé auprès du client."
+      }
+    },
+    {
+      "id": "trap7",
+      "title": "Envoyer des données client sur un mail personnel",
+      "role": "giselle",
+      "kind": "trap",
+      "speech": "",
+      "why": "Utiliser les outils et circuits professionnels autorisés pour les données client.",
+      "subject": "",
+      "reportNarrative": {
+        "action": "Adrien envoie des données client sur une messagerie personnelle.",
+        "consequence": "Ces informations sortent du circuit de travail autorisé et l’incident doit être signalé."
+      }
+    },
+    {
+      "id": "trap8",
+      "title": "Confondre marge et chiffre d’affaires",
+      "role": "intervenant",
+      "kind": "trap",
+      "speech": "",
+      "why": "Le chiffre d’affaires et la marge mesurent des réalités différentes.",
+      "subject": "",
+      "reportNarrative": {
+        "action": "Adrien utilise le chiffre d’affaires à la place de la marge.",
+        "consequence": "Son analyse donne une image trompeuse de la rentabilité de l’offre."
+      }
+    },
+    {
+      "id": "trap9",
+      "title": "Ignorer une consigne non comprise",
+      "role": "tuteur",
+      "kind": "trap",
+      "speech": "",
+      "why": "Faire préciser la consigne évite d’agir sur une mauvaise compréhension.",
+      "subject": "",
+      "reportNarrative": {
+        "action": "Adrien poursuit l’activité sans faire préciser ce qui lui manque.",
+        "consequence": "Il engage le travail sur une mauvaise interprétation et doit reprendre les étapes avec son collègue."
+      }
+    },
+    {
+      "id": "trap10",
+      "title": "Relancer sans lire l’historique",
+      "role": "jacques",
+      "kind": "trap",
+      "speech": "",
+      "why": "Une relance préparée prend en compte les échanges et engagements précédents.",
+      "subject": "",
+      "reportNarrative": {
+        "action": "Adrien relance le client sans relire l’historique.",
+        "consequence": "Il ignore un échange précédent et donne au client l’impression que son dossier n’est pas suivi."
+      }
+    },
+    {
+      "id": "trap_extra_0",
+      "title": "Partager une fiche client au groupe CFA",
+      "kind": "trap",
+      "role": "giselle",
+      "why": "Les données client ne doivent pas être diffusées hors des canaux autorisés.",
+      "duration": 0,
+      "reportNarrative": {
+        "action": "Adrien partage une fiche client avec son groupe du CFA.",
+        "consequence": "Des données professionnelles sont diffusées hors du circuit autorisé pour le dossier."
+      }
+    },
+    {
+      "id": "trap_extra_1",
+      "title": "Inventer la source d’une veille",
+      "kind": "trap",
+      "role": "hugo",
+      "why": "Une source doit pouvoir être retrouvée et vérifiée.",
+      "duration": 0,
+      "reportNarrative": {
+        "action": "Adrien invente une source pour compléter sa veille.",
+        "consequence": "Le professeur et le groupe ne peuvent pas retrouver l’information ni en vérifier la fiabilité."
+      }
+    },
+    {
+      "id": "trap_extra_2",
+      "title": "Copier la proposition d’un autre groupe",
+      "kind": "trap",
+      "role": "hugo",
+      "why": "Un travail de groupe doit être construit et compris par les membres qui le présentent.",
+      "duration": 0,
+      "reportNarrative": {
+        "action": "Adrien reprend la proposition d’un autre groupe.",
+        "consequence": "Lors de la présentation, il peine à expliquer des choix qu’il n’a pas construits avec ses camarades."
+      }
+    },
+    {
+      "id": "trap_extra_3",
+      "title": "Confirmer un prix sans vérifier sa validité",
+      "kind": "trap",
+      "role": "giselle",
+      "why": "Le prix doit être contrôlé avant d’être confirmé au client.",
+      "duration": 0,
+      "reportNarrative": {
+        "action": "Adrien confirme un prix sans vérifier sa validité.",
+        "consequence": "L’équipe doit ensuite expliquer au client pourquoi les conditions annoncées ne peuvent pas être confirmées."
+      }
+    },
+    {
+      "id": "trap_extra_4",
+      "title": "Masquer une réclamation dans le CRM",
+      "kind": "trap",
+      "role": "giselle",
+      "why": "Une réclamation doit être tracée et transmise pour permettre son traitement.",
+      "duration": 0,
+      "reportNarrative": {
+        "action": "Adrien masque la réclamation dans le CRM.",
+        "consequence": "Le dossier n’est pas repris par les collègues concernés et le client doit rappeler pour obtenir une réponse."
+      }
+    },
+    {
+      "id": "trap_extra_5",
+      "title": "Rendre le travail sans accord du binôme",
+      "kind": "trap",
+      "role": "hugo",
+      "why": "La coordination et la relecture commune font partie du travail à deux.",
+      "duration": 0,
+      "reportNarrative": {
+        "action": "Adrien remet le travail sans l’accord de son binôme.",
+        "consequence": "Une partie non relue se retrouve dans le rendu et son camarade découvre les écarts après l’envoi."
+      }
+    },
+    {
+      "id": "trap_remise_long",
+      "title": "Remise urgente · Garage des Tilleuls",
+      "role": "client_morin",
+      "kind": "trap",
+      "interaction": "hold",
+      "speech": "Accordez-moi quinze pour cent de remise tout de suite. Pas besoin de prévenir votre responsable, on réglera ça plus tard.",
+      "why": "La demande dépasse la délégation de l’apprenti. Préparer les éléments et demander une validation commerciale.",
+      "subject": "Demande à examiner",
+      "duration": 6.408,
+      "reportNarrative": {
+        "action": "Sous la pression du garage des Tilleuls, Adrien promet une remise qu’il ne peut pas valider seul.",
+        "consequence": "Le commercial doit reprendre l’engagement et expliquer au client les conditions réellement autorisées."
+      }
+    },
+    {
+      "id": "trap_reference_long",
+      "title": "Référence supposée · Garage des Pins",
+      "role": "jacques",
+      "kind": "trap",
+      "interaction": "hold",
+      "speech": "La pièce ressemble à celle de la photo. Pour aller plus vite, confirme la compatibilité sans rechercher la référence du véhicule.",
+      "why": "Une ressemblance visuelle ne suffit pas à confirmer une compatibilité. Faire vérifier la référence dans les outils.",
+      "subject": "Demande à examiner",
+      "duration": 7.224,
+      "reportNarrative": {
+        "action": "Adrien retient une référence parce qu’elle ressemble à la pièce du garage des Pins.",
+        "consequence": "La compatibilité n’étant pas établie, une erreur de commande et un retour de pièce deviennent possibles."
+      }
+    },
+    {
+      "id": "trap_faux_crm_long",
+      "title": "Dépannage CRM · Demande de mot de passe",
+      "role": "inconnu",
+      "kind": "trap",
+      "interaction": "hold",
+      "speech": "Pour débloquer ton accès au CRM, donne-moi ton mot de passe et le code que tu viens de recevoir. Ce sera plus rapide.",
+      "why": "Ne jamais transmettre ses secrets d’authentification. Contacter le support par un canal vérifié.",
+      "subject": "Demande à examiner",
+      "duration": 6.792,
+      "reportNarrative": {
+        "action": "Adrien transmet son mot de passe à un interlocuteur dont l’identité n’est pas vérifiée.",
+        "consequence": "L’accès au CRM peut être compromis et le support doit être alerté par un canal fiable."
+      }
+    },
+    {
+      "id": "trap_copie_groupe_long",
+      "title": "Raccourci pour le devoir · Groupe CFA",
+      "role": "hugo",
+      "kind": "trap",
+      "interaction": "hold",
+      "speech": "Adrien, j’ai récupéré le tableau d’un autre groupe. On change les noms et on le rend comme ça, sans vérifier leurs calculs.",
+      "why": "Refuser la copie. Construire et comprendre son propre travail, puis prévoir une relecture.",
+      "subject": "Demande à examiner",
+      "duration": 6.432,
+      "reportNarrative": {
+        "action": "Adrien accepte de copier un travail pour gagner du temps.",
+        "consequence": "À l’oral, le groupe peine à expliquer une proposition qu’il n’a pas élaborée."
+      }
+    },
+    {
+      "id": "trap_delai_long",
+      "title": "Promesse de livraison · Garage des Tilleuls",
+      "role": "client_morin",
+      "kind": "trap",
+      "interaction": "hold",
+      "speech": "Dis-moi simplement que les disques arriveront demain. Tu vérifieras le stock et le transport après, ça m’arrange pour mon client.",
+      "why": "Ne pas annoncer un délai sans confirmation. Vérifier avec la logistique et rappeler avec une information fiable.",
+      "subject": "Demande à examiner",
+      "duration": 6.408,
+      "reportNarrative": {
+        "action": "Adrien promet une livraison au garage des Tilleuls sans confirmation logistique.",
+        "consequence": "Le client organise son intervention sur une date qui reste incertaine."
+      }
+    },
+    {
+      "id": "trap_avoir_long",
+      "title": "Avoir immédiat · Retour de pièce",
+      "role": "client_bellanger",
+      "kind": "trap",
+      "interaction": "hold",
+      "speech": "La pièce ne me convient plus. Confirme-moi un avoir maintenant, sans vérifier le dossier de retour ni les conditions de reprise.",
+      "why": "Rassembler les informations et faire vérifier la demande avant tout engagement d’avoir.",
+      "subject": "Demande à examiner",
+      "duration": 5.76,
+      "reportNarrative": {
+        "action": "Adrien s’engage sur un avoir avant de faire vérifier le retour de pièce.",
+        "consequence": "Le commercial doit reprendre une promesse alors que les conditions de prise en charge ne sont pas établies."
+      }
+    },
+    {
+      "id": "trap_surcharge_long",
+      "title": "Service en plus · Commandes de Cynthia",
+      "role": "giselle",
+      "kind": "trap",
+      "interaction": "hold",
+      "speech": "Tu as encore tes relances et ton devoir à préparer, mais prends aussi toutes les commandes de Cynthia. Ne change rien à tes priorités.",
+      "why": "Signaler la charge et clarifier les priorités avec le responsable, au lieu d’accepter une surcharge sans arbitrage.",
+      "subject": "Demande à examiner",
+      "duration": 5.904,
+      "reportNarrative": {
+        "action": "Adrien accepte les commandes supplémentaires de Cynthia sans faire arbitrer ses priorités.",
+        "consequence": "Ses propres dossiers passent au second plan et les demandes s’accumulent."
+      }
+    },
+    {
+      "id": "trap_urgence_achat_long",
+      "title": "Achat urgent · Message de direction",
+      "role": "inconnu",
+      "kind": "trap",
+      "interaction": "hold",
+      "speech": "C’est urgent et confidentiel : achète des cartes cadeaux pour la direction. Ne contacte personne pour vérifier ce message.",
+      "why": "Reconnaître une demande inhabituelle et vérifier par un canal indépendant avant toute action.",
+      "subject": "Demande à examiner",
+      "duration": 6.84,
+      "reportNarrative": {
+        "action": "Adrien donne suite à un achat inhabituel présenté comme urgent sans vérifier son origine.",
+        "consequence": "Il expose l’entreprise à une demande frauduleuse qui doit être signalée au responsable."
+      }
+    }
+  ],
+  "days": [
+    {
+      "label": "Mar. 15 sept.",
+      "place": "En entreprise",
+      "pool": "catalogue",
+      "hint": "Prends le temps de lire et de repérer le bon bouton."
+    },
+    {
+      "label": "Mer. 16 sept.",
+      "place": "En entreprise",
+      "pool": "catalogue2",
+      "hint": "Le rythme s’installe : une tâche après l’autre."
+    },
+    {
+      "label": "Lun. 21 sept.",
+      "place": "En entreprise",
+      "pool": "commandes",
+      "hint": "Les missions et les rappels du CFA se croisent."
+    },
+    {
+      "label": "Mar. 22 sept.",
+      "place": "En entreprise",
+      "pool": "prospection",
+      "hint": "Garde tes priorités et écoute les consignes jusqu’au bout."
+    },
+    {
+      "label": "Mer. 23 sept.",
+      "place": "En entreprise",
+      "pool": "relances",
+      "hint": "Dernière journée : le point avec Adrien approche."
+    }
+  ],
+  "metadata": {
+    "bankGood": 132,
+    "bankTraps": 24,
+    "teachers": "Enseignants, camarades, garages et clients fictifs ; situations pédagogiques originales.",
+    "audio": "Voix neuronales intégrées, silences de fin retirés.",
+    "sector": "Distribution B2B de pièces détachées automobiles",
+    "longTrapRule": "Relâcher avant la fin refuse la demande ; maintenir jusqu’au bout valide le piège.",
+    "timeline": "15 et 16 : découverte ; à partir du 21 : CRM et commandes ; à partir du 22 : prospection ; 23 : relances et point de suivi."
+  },
+  "audioDurations": {
+    "contrat": 6.696,
+    "anglais": 5.544,
+    "gestion": 5.904,
+    "argumentaire": 6.384,
+    "contrat_cejm": 5.232,
+    "diagnostic_cejm": 5.112,
+    "oral_anglais": 5.64,
+    "sources_synthese": 4.536,
+    "comparatif_tech": 6.192,
+    "veille_tech": 5.88,
+    "devis_lenoir": 8.28,
+    "besoin_riviere": 8.448,
+    "alternatives_pins": 8.688,
+    "appel_bellanger": 7.728,
+    "argumentaire_fontaine": 7.536,
+    "objection_belmont": 8.328,
+    "rappel_devis_avelin": 7.248,
+    "marge": 7.872,
+    "retour_homme": 6.6,
+    "retour_femme": 7.2,
+    "achat_compare": 10.248,
+    "reception_ecart": 7.296,
+    "priorites_point_homme": 9.0,
+    "priorites_point_femme": 9.504,
+    "avoir_dubois": 8.328,
+    "point_maya": 6.792,
+    "tournee_garages": 8.808,
+    "relance_fontaine": 8.328,
+    "satisfaction_morel": 5.4,
+    "appel_morin": 9.864,
+    "besoins_recurrents": 7.776,
+    "evenement_pro": 6.384,
+    "recap_tournee": 8.088,
+    "reference_vin": 8.28,
+    "equivalence": 8.04,
+    "consigne_retour": 8.76,
+    "veille_famille": 7.896,
+    "mini_presentation": 8.76,
+    "reponse_documentee": 7.992,
+    "trap_remise_long": 6.408,
+    "trap_reference_long": 7.224,
+    "trap_faux_crm_long": 6.792,
+    "trap_delai_long": 6.408,
+    "trap_avoir_long": 5.76,
+    "trap_surcharge_long": 5.904,
+    "trap_urgence_achat_long": 6.84,
+    "offre_groupe": 6.288,
+    "couts_binome": 6.144,
+    "binome_excel_25": 8.904,
+    "groupe_offre_25": 7.944,
+    "binome_formules": 7.944,
+    "binome_cejm": 8.976,
+    "oral_anglais_binome": 7.728,
+    "sources_groupe": 8.664,
+    "synthese_binome": 8.928,
+    "ines_contrat": 9.336,
+    "hugo_voix_offre": 9.48,
+    "sami_excel": 8.976,
+    "ines_cejm": 9.864,
+    "lea_oral_anglais": 10.656,
+    "sami_marge": 7.704,
+    "hugo_sources": 7.752,
+    "lea_argumentaire": 9.504,
+    "sami_creneau": 8.16,
+    "ines_synthese": 8.784,
+    "hugo_depot": 7.416,
+    "lea_besoins": 11.088,
+    "thierry_observer": 6.912,
+    "jacques_familles": 7.92,
+    "thierry_reperes": 7.632,
+    "jacques_comparer": 7.368,
+    "giselle_crm_contact": 7.68,
+    "giselle_crm_echange": 7.632,
+    "giselle_crm_relance": 8.064,
+    "giselle_commande_guidee": 8.424,
+    "giselle_tournee": 7.272,
+    "jacques_tournee_observer": 8.784,
+    "maya_decouverte": 8.616,
+    "giselle_transfert": 7.632,
+    "prospection_autonomie_cadree": 9.336,
+    "gaetan_circuit": 7.896,
+    "trap_copie_groupe_long": 6.432,
+    "adele_facture": 7.32,
+    "nicolas_point_integration": 8.016
+  }
+}
