@@ -413,6 +413,16 @@ html[data-screen="play"] .top .brand{font-size:12px}html[data-screen="play"] .to
 }
 
 @media(orientation:portrait) and (max-width:850px) and (max-height:650px){#play .who,#play .avatar{display:none}#play .voicebox{padding:7px 10px}#play .touchmission{font-size:12px;margin:0 0 4px}#play .transcript{font-size:12px;line-height:1.25}#play .vstatus{font-size:10px}#play{gap:4px;grid-template-rows:32px 50px auto minmax(70px,1fr) 58px 44px}#play .keys,#play .key{height:58px}}
+
+/* v27: clear named desktop grid areas before flattening the portrait layout. */
+@media(orientation:portrait) and (max-width:850px){
+ #play{grid-template-areas:none!important;grid-auto-columns:0;justify-items:stretch}
+ #play .gamegrid,#play .stage{grid-area:auto!important;grid-template-areas:none!important}
+ #play .days,#play .gamehud,#play .side,#play .monitor,#play .keys,#play .gameactions{grid-area:auto!important;grid-column:1 / -1!important;min-width:0!important;max-width:100%!important;justify-self:stretch}
+ #play .days{grid-row:1!important}#play .gamehud{grid-row:2!important}#play .side{grid-row:3!important}#play .monitor{grid-row:4!important}#play .keys{grid-row:5!important}#play .gameactions{grid-row:6!important}
+ #play .gamehud .hudscore{grid-column:auto!important}
+ #play .gamehud>div{min-width:0!important}
+}
 </style></head><body><div class="shell">
 <header class="top"><div><div class="brand">LE TEMPO D’ADRIEN</div><div class="caps">Mission 04 · Défi 03</div></div></header>
 <main><section id="intro"><div class="hero gamehero"><div class="introcopy"><span class="stamp caps">Mission 04 · Défi 03</span><h1>Le tempo<br>d’Adrien</h1><p class="hero-subtitle">Entreprise. CFA. Travail de groupe.<br><strong>À toi de trouver le bon rythme.</strong></p><div class="gamebadges"><span><b>05</b> journées</span><span><b>20</b> situations</span><span><b>★</b> un trophée à décrocher</span></div></div><div class="hero-objective"><div class="arcade-art" aria-hidden="true"><svg viewBox="0 0 440 260"><defs><linearGradient id="heroRail" x2="0" y2="1"><stop stop-color="#12374c"/><stop offset="1" stop-color="#03131f"/></linearGradient><filter id="heroGlow"><feGaussianBlur stdDeviation="4"/></filter></defs><path d="M166 15H274L393 231H47Z" fill="url(#heroRail)" stroke="#36d8dc" stroke-opacity=".65"/><path d="M166 15 47 231M274 15 393 231" stroke="#46dfde" stroke-width="5" filter="url(#heroGlow)"/><g stroke="#8bdde2" stroke-opacity=".18"><path d="M187.6 15 125 220M209.2 15 188.5 220M230.8 15 251.5 220M252.4 15 315 220"/></g><g class="art-cues"><ellipse data-hero-lane="2" cx="220.000" cy="65" rx="12" ry="5" fill="#f5c15c"/><ellipse data-hero-lane="4" cx="303.260" cy="113" rx="16" ry="6" fill="#af97f5"/><ellipse data-hero-lane="0" cx="118.753" cy="157" rx="20" ry="7" fill="#70daa6"/><ellipse data-hero-lane="3" cx="276.336" cy="187" rx="25" ry="8" fill="#68bbfa"/></g><g stroke-width="3" fill="#0b2334"><ellipse cx="93" cy="220" rx="25" ry="10" stroke="#8cda83"/><ellipse cx="157" cy="220" rx="25" ry="10" stroke="#f08080"/><ellipse cx="220" cy="220" rx="25" ry="10" stroke="#efc76a"/><ellipse cx="283" cy="220" rx="25" ry="10" stroke="#84b9ef"/><ellipse cx="347" cy="220" rx="25" ry="10" stroke="#c2a2ed"/></g></svg></div><p>Repère. Choisis.<br><em>Garde le tempo.</em></p><small>Avant votre point de suivi du <strong>23 septembre</strong>.</small></div></div>
