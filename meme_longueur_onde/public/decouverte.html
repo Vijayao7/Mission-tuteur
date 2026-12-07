@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Même longueur d’onde : le jeu, à la table de pause</title>
+<style>
+:root{--panel:#fffdf8;--ink:#1a202c;--line:#ddd5c4;--muted:#5b6475;--ind:#434190;--mag:#b83280;--blue:#3182ce;--yel:#ecc94b;--d:min(96vw,54vh,680px);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--panel:#232838;--ink:#f1f3f8;--line:#3b4256;--muted:#aab2c5}}
+:root[data-theme="dark"]{--panel:#232838;--ink:#f1f3f8;--line:#3b4256;--muted:#aab2c5}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;background:#12151d;color:var(--ink);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button{font:inherit;cursor:pointer}
+#room{position:fixed;inset:0;background:linear-gradient(#d3cbbb 0 36%,#9d9382 36% 38%,#5b5249 38%)}
+#win{position:absolute;left:6%;top:4%;width:22%;height:24%;border:6px solid #ece7db;border-radius:3px;background:repeating-linear-gradient(#c3e3f6 0 9px,#a8cde6 9px 11px);box-shadow:0 0 70px 24px #fff7}
+#mach{position:absolute;right:6%;top:8%;width:9%;height:26%;border-radius:6px;background:linear-gradient(#444b5d,#1f2430);box-shadow:inset 0 0 0 3px #5a6275}
+#mach:after{content:"";position:absolute;left:25%;right:25%;top:55%;height:12%;background:#10131a;border-radius:3px}
+#adr{position:absolute;left:50%;top:3%;width:min(28vw,26vh,210px);transform:translateX(-50%);filter:drop-shadow(0 6px 8px #0005)}
+#bubble{position:absolute;left:calc(50% + min(12vw,12vh));top:4%;max-width:min(40vw,330px);padding:8px 11px;background:#fffdf8;color:#1a202c;border-radius:12px 12px 12px 2px;box-shadow:0 4px 12px #0004;font-size:13px;opacity:0;transition:opacity .3s}
+#bubble.on{opacity:1}
+#stage{position:absolute;left:50%;top:26%;width:var(--d);transform:translateX(-50%);perspective:900px}
+#plane{position:relative;width:100%;aspect-ratio:1;transform:rotateX(40deg);transform-origin:50% 20%;border-radius:50%;
+background:radial-gradient(circle at 50% 40%,#b98a5a,#8a5d33 70%,#6e4623),repeating-linear-gradient(95deg,#0000 0 9px,#0001 9px 10px);box-shadow:0 30px 40px #0007,inset 0 0 0 6px #5e3d1e}
+#plane>*,#board>*{position:absolute}
+.cup{width:7%;aspect-ratio:1;border-radius:50%;background:radial-gradient(#3b2415 38%,#f4efe6 40%);box-shadow:0 4px 6px #0006}
+#box{left:30%;top:36%;width:40%;height:26%;transition:all 1s ease;z-index:3}
+#box .base{inset:0;position:absolute;border-radius:6px;background:linear-gradient(#3a3560,#27234a);box-shadow:0 10px 16px #0007}
+#box .base:before{content:"";position:absolute;inset:10% 6%;background:linear-gradient(90deg,#b83280 0 30%,#0000 30% 36%,#6a7280 36% 66%,#0000 66% 72%,#3182ce 72% 80%,#ecc94b 80% 88%,#0000 88%);border-radius:3px;opacity:.85}
+#box .lid{position:absolute;inset:-2%;border-radius:7px;background:linear-gradient(135deg,#4c4ab0,#2e2c78);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 12px 20px #0008;transition:transform 1s ease,opacity .5s ease .7s;cursor:pointer;border:2px solid #ffffff30}
+#box .lid b{font-size:calc(var(--d)*.04);letter-spacing:.02em}
+#box .lid small{font-size:calc(var(--d)*.021);opacity:.85;padding:0 8%}
+#box .lid i{display:flex;gap:4%;margin-top:4%}
+#box .lid i s{width:calc(var(--d)*.04);height:calc(var(--d)*.027);border-radius:3px;background:#fff}
+#box.open .lid{transform:translate(8%,-90%) rotate(-5deg);opacity:0;cursor:default}
+#plane.set #box{left:54%;top:70%;width:26%;height:17%}
+#liv{pointer-events:none;left:14%;top:70%;width:14%;height:16%;border-radius:3px;background:#fffdf8;color:#434190;font-weight:700;font-size:calc(var(--d)*.02);display:flex;align-items:center;justify-content:center;text-align:center;box-shadow:0 5px 8px #0006;opacity:0;transform:translate(60%,-30%);transition:all .8s;border-left:6px solid #434190;cursor:pointer;z-index:4}
+#plane.open #liv{opacity:1;transform:none;pointer-events:auto}
+#board{left:14%;top:17%;width:72%;height:48%;border-radius:8px;background:#f3eedf;box-shadow:0 8px 14px #0007,inset 0 0 0 3px #434190;opacity:0;transform:scale(.7);transition:all .9s;z-index:1;pointer-events:none}
+#plane.set #board{opacity:1;transform:none}
+.sl{border:2px dashed #8d93a5;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:calc(var(--d)*.016);color:#6a7080;font-weight:700;text-align:center;line-height:1.1}
+.sl>.pc{position:static}
+#s-deck{left:3%;top:6%;width:21%;height:38%}#s-q{left:27%;top:6%;width:21%;height:38%}
+#s-alt{left:52%;top:6%;width:20%;height:38%;border-color:#b83280}#s-tut{left:75%;top:6%;width:20%;height:38%;border-color:#434190}
+#s-ok{left:3%;top:52%;width:10%;aspect-ratio:1;border-radius:50%;border-color:#3182ce}
+#s-par{left:27%;top:50%;width:21%;height:26%}
+#s-ko{left:52%;top:52%;width:10%;aspect-ratio:1;border-radius:50%;border-color:#c9a227}
+#stock{left:70%;top:52%;width:26%;height:24%;display:flex;gap:10%;align-items:center;justify-content:center;opacity:0;transition:opacity .6s}
+#plane.stk #stock{opacity:1}
+#stock u,.tok{width:44%;aspect-ratio:1;border-radius:50%;display:block;box-shadow:0 3px 4px #0006,inset 0 0 0 3px #fff6}
+#stock u:first-child,.tok.b{background:#3182ce}#stock u:last-child,.tok.y{background:#ecc94b}
+#chem{left:3%;top:82%;width:94%;height:14%;display:flex;justify-content:space-between}
+#chem i{height:100%;aspect-ratio:1;border:2px dashed #8d93a5;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;color:#9aa0b0;font-size:calc(var(--d)*.02);font-weight:700}
+#chem .tok{width:92%}
+.pc{width:88%;height:86%;border-radius:6px;box-shadow:0 3px 6px #0006;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;animation:pop .45s}
+@keyframes pop{from{transform:translateY(-30px) scale(1.2);opacity:0}}
+.pc.back{background:repeating-linear-gradient(45deg,#2e2c78 0 6px,#434190 6px 12px)}
+.pc.back.a{background:repeating-linear-gradient(45deg,#8a2461 0 6px,#b83280 6px 12px)}
+.pc.face{font-size:calc(var(--d)*.06)}.pc.face.a{background:#b83280}.pc.face.t{background:#434190}
+.pc.q{background:var(--c);font-size:calc(var(--d)*.018);text-align:center;padding:4px}
+.pc.pl{background:#2d3748;font-size:calc(var(--d)*.016)}
+.pk{width:9%;height:11%;display:none;z-index:2}.pk b{position:absolute;inset:0;border-radius:4px;box-shadow:0 2px 3px #0006}
+#pa{left:44%;top:3%}#pt{left:38%;top:70%}
+#pa b{background:#b83280}#pt b{background:#434190}
+#pa b:nth-child(2),#pt b:nth-child(2){transform:translate(3px,-3px);filter:brightness(1.2)}
+#plane.pks .pk{display:block}
+#vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,#0000 55%,#000a)}
+#tag{position:fixed;left:10px;top:calc(8px + env(safe-area-inset-top,0px));background:#000a;color:#fff;font-size:12px;padding:4px 9px;border-radius:99px}
+#hud{position:fixed;left:0;right:0;bottom:0;max-height:48vh;overflow:auto;background:var(--panel);border-top:1px solid var(--line);box-shadow:0 -10px 30px #0006;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}
+#hud>div{max-width:760px;margin:0 auto}
+#msg{font-size:15px;margin-bottom:8px}
+#btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#btns button{background:var(--ind);color:#fff;border:0;border-radius:10px;padding:10px 14px;font-weight:600}
+#btns button.ghost{background:none;color:var(--muted);border:1px solid var(--line)}
+#btns button.opt{background:none;color:var(--ink);border:1px solid var(--ind);text-align:left}
+.qc{border:2px solid var(--c);border-radius:12px;overflow:hidden;background:var(--panel)}
+.qc header{background:var(--c);color:#fff;display:flex;justify-content:space-between;padding:6px 12px;font-size:12px;letter-spacing:.04em}
+.qc p{margin:8px 12px;font-weight:700}
+.qc button{display:flex;align-items:center;gap:10px;width:calc(100% - 24px);margin:5px 12px;padding:7px 10px;text-align:left;border:1px solid var(--line);border-radius:9px;background:none;color:var(--ink)}
+.qc button i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--c);color:#fff;font-style:normal;font-weight:700;display:grid;place-items:center;font-size:13px}
+.qc button.me{outline:2px solid var(--ind)}.qc button.ad{outline:2px solid var(--mag)}
+.qc em{margin-left:auto;font-size:11px;font-style:normal;font-weight:700}
+.qc button.me em{color:var(--ind)}.qc button.ad em{color:var(--mag)}
+.qc button:disabled{cursor:default}.qc button:not(:disabled):hover{background:#7773}
+.ver{display:inline-block;padding:2px 10px;border-radius:99px;color:#fff;font-weight:700;font-size:13px}
+.ver.o{background:var(--blue)}.ver.k{background:#b08d12}
+#ov,#modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:#000c;z-index:20;padding:16px}
+#ov.on,#modal.on{display:flex}
+.card{background:var(--panel);color:var(--ink);border-radius:16px;padding:20px;max-width:440px;width:100%;box-shadow:0 20px 50px #000a}
+.card h2{margin:0 0 8px;color:var(--ind)}
+.card button{background:var(--ind);color:#fff;border:0;border-radius:10px;padding:10px 14px;font-weight:600;margin:8px 8px 0 0}
+.card button.ghost{background:none;color:var(--muted);border:1px solid var(--line)}
+.pg{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div id="room">
+ <div id="win"></div><div id="mach"></div>
+ <svg id="adr" viewBox="0 0 200 200" aria-label="Adrien, assis en face de vous">
+  <path d="M18 200Q26 138 100 134Q174 138 182 200Z" fill="#3b6ea5"/><path d="M86 130h28v14l-14 10-14-10z" fill="#e0a982"/>
+  <circle cx="100" cy="82" r="38" fill="#e8b894"/>
+  <path d="M61 78Q58 36 100 34Q142 36 139 78Q126 56 100 56Q74 56 61 78Z" fill="#3a2a22"/>
+  <circle cx="86" cy="84" r="3.2" fill="#2b2b2b"/><circle cx="114" cy="84" r="3.2" fill="#2b2b2b"/>
+  <path id="mouth" d="M92 104h16" stroke="#7a4a3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+ </svg>
+ <div id="bubble"></div>
+ <div id="stage"><div id="plane">
+  <div class="cup" style="left:10%;top:44%"></div><div class="cup" style="left:84%;top:44%"></div>
+  <div id="board">
+   <div class="sl" id="s-deck">PIOCHE</div><div class="sl" id="s-q">QUESTION<br>EN COURS</div>
+   <div class="sl" id="s-alt">ADRIEN</div><div class="sl" id="s-tut">VOUS</div>
+   <div class="sl" id="s-ok">ACCORD</div><div class="sl" id="s-par">PARLONS-EN</div><div class="sl" id="s-ko">ÉCART</div>
+   <div id="stock"><u></u><u></u></div>
+   <div id="chem"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i></div>
+  </div>
+  <div class="pk" id="pa"><b></b><b></b></div><div class="pk" id="pt"><b></b><b></b></div>
+  <div id="liv">Livret<br>de règles</div>
+  <div id="box"><div class="base"></div><div class="lid" id="lid"><b>Même longueur d’onde</b><small>Le jeu de cartes du tuteur et de son alternant·e</small><i><s style="background:#2b6cb0"></s><s style="background:#c05621"></s><s style="background:#2f855a"></s></i></div></div>
+ </div></div>
+</div>
+<div id="vig"></div><div id="tag">Vue du tuteur · salle de pause</div>
+<div id="hud"><div><div id="msg"></div><div id="cardv"></div><div id="btns"></div></div></div>
+<div id="ov"><div class="card" id="ovc"></div></div>
+<div id="modal"><div class="card" id="mc"></div></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],L="ABCD",wait=ms=>new Promise(r=>setTimeout(r,ms));
+const CARDS=[
+{c:"#2B6CB0",t:"Façon de travailler",
+ A:{q:"Quand je ne comprends pas une consigne, je…",o:["demande tout de suite des précisions.","cherche seul un moment avant de demander.","demande à un collègue plutôt qu’à mon tuteur.","attends que mon tuteur soit disponible."]},
+ ans:1,why:"Je ne veux pas te déranger quand tu es au téléphone. Alors je cherche d’abord de mon côté.",
+ B:{q:"Quand mon alternant me pose une question en plein travail, je…",o:["m’arrête et lui réponds.","lui dis que je reviens vers lui dès que possible.","lui demande de noter sa question pour plus tard.","lui donne une réponse rapide pour qu’il avance."]},
+ guess:2,why2:"Je croyais que tu préférais ne pas être interrompu. Du coup, je note mes questions et j’attends."},
+{c:"#C05621",t:"Erreurs et imprévus",
+ A:{q:"Quand je m’aperçois d’une erreur de ma part, je…",o:["préviens tout de suite.","essaie d’abord de la corriger avant d’en parler.","attends le bon moment pour en parler.","espère que ça passera inaperçu."]},
+ ans:1,why:"J’ai peur que tu me juges. Alors j’essaie de réparer avant de t’en parler.",
+ B:{q:"Quand mon alternant m’annonce une erreur, ma première réaction est de…",o:["chercher la solution avec lui.","comprendre ce qui s’est passé.","rappeler la règle ou la consigne.","la corriger moi-même et passer à autre chose."]},
+ guess:2,why2:"La dernière fois, j’ai eu l’impression qu’on me rappelait d’abord la règle."},
+{c:"#2F855A",t:"Feedback et attentes",
+ A:{q:"Je préfère recevoir un retour sur mon travail…",o:["tout de suite, à chaud.","en fin de journée.","lors d’un point régulier.","par écrit, pour pouvoir le relire."]},
+ ans:3,why:"À chaud, je retiens mal. J’ai besoin de relire tranquillement.",
+ B:{q:"Je donne plutôt mes retours…",o:["sur le moment.","en fin de journée.","lors d’un point prévu.","par écrit."]},
+ guess:0,why2:"Je croyais que tu disais tout sur le moment. Du coup, je redoutais un peu les retours."}];
+const RULES=[["But du jeu","Comparez vos façons de faire, et ce que vous imaginez de celles de l’autre. Il n’y a ni gagnant ni perdant. Objectif commun : 8 jetons, ou 6 cartes jouées."],
+["Une manche","1. On lit la question. 2. L’alternant répond en secret, le tuteur devine sa réponse. 3. On retourne les cartes ensemble : même lettre, c’est un accord (jeton bleu) ; sinon, c’est un écart. 4. On retourne la carte : les rôles s’inversent."],
+["En cas d’écart","On pioche une carte Parlons-en. Celui qui a répondu explique ; l’autre dit ce qu’il n’avait pas imaginé. Quand chacun a parlé : jeton jaune. À tout moment, on peut poser « Je passe », sans se justifier."],
+["Le Pacte","Pour finir : un engagement chacun, un petit rituel, une date pour en reparler. Notez accords et écarts dans le carnet. Trois règles d’or : pas de bonne réponse, on parle de ce qui se passe ici, on a le droit de passer."]];
+const ENG=["Je te dis quand je suis joignable et quand je ne le suis pas.","Je te donne mes retours au moment que tu choisis.","On prend 10 minutes chaque vendredi pour faire le point."];
+let S={ci:0,side:"A",acc:0,ec:0,tok:0},res=null;
+const H={m:$("#msg"),c:$("#cardv"),b:$("#btns")};
+const say=t=>H.m.innerHTML=t;
+const btns=a=>{H.b.innerHTML="";a.forEach(([t,f,c])=>{const b=document.createElement("button");b.innerHTML=t;if(c)b.className=c;b.onclick=f;H.b.appendChild(b)})};
+const bub=(t,m)=>{const b=$("#bubble");b.textContent=t||"";b.classList.toggle("on",!!t);$("#mouth").setAttribute("d",m==="s"?"M90 102Q100 112 110 102":m==="c"?"M91 106Q100 99 109 106":"M92 104h16")};
+function modal(h){$("#mc").innerHTML=h;$("#modal").classList.add("on")}
+function rules(p=0){const r=RULES[p];modal(`<div class="pg">Livret de règles · ${p+1}/${RULES.length}</div><h2>${r[0]}</h2><p>${r[1]}</p>${p>0?`<button class="ghost" onclick="rules(${p-1})">◀ Précédent</button>`:""}${p<RULES.length-1?`<button onclick="rules(${p+1})">Suivant ▶</button>`:`<button onclick="closeRules()">J’ai compris</button>`}`)}
+function closeRules(){$("#modal").classList.remove("on");if(S.setup===undefined)setup()}
+$("#liv").onclick=()=>rules(0);
+function intro(){$("#ov").classList.add("on");$("#ovc").innerHTML=`<h2>Pause de 15 h 10</h2><p>Salle de pause. Adrien vient de s’asseoir en face de vous, deux cafés sur la table. Vous sortez de votre sac la boîte du jeu « Même longueur d’onde ».</p><p class="pg">Vous êtes le tuteur : vous ouvrez la boîte, vous installez le jeu, vous jouez trois cartes avec Adrien.</p><button onclick="start()">S’asseoir à la table</button>`}
+function start(){$("#ov").classList.remove("on");S={ci:0,side:"A",acc:0,ec:0,tok:0};["plane"].forEach(i=>$("#"+i).className="");$("#box").classList.remove("open");$$("#board .sl").forEach(e=>e.innerHTML=e.dataset.l||e.innerHTML);$$("#chem i").forEach((e,i)=>e.textContent=i+1);H.c.innerHTML="";bub("Alors, c’est quoi ce jeu ?");
+say("Une boîte est posée sur la table. <b>Ouvrez-la.</b>");btns([["Ouvrir la boîte",openBox]]);$("#lid").onclick=openBox}
+function openBox(){const b=$("#box");if(b.classList.contains("open"))return;b.classList.add("open");$("#plane").classList.add("open");bub("Ah, il y a un livret de règles !","s");
+say("Dans la boîte : le plateau, les cartes, des jetons… et un <b>livret de règles</b>. Sortez-le et lisez-le avec Adrien.");btns([["Lire le livret de règles",()=>rules(0)]])}
+const STEPS=[["Déplier le plateau",()=>{$("#plane").classList.add("set","stk");bub("Il est grand, ce plateau.")}],
+["Poser la pioche des cartes Question",()=>{$("#s-deck").innerHTML='<div class="pc back"></div>';bub("")}],
+["Distribuer les cartes réponse (A à D) et les cartes « Je passe »",()=>{$("#plane").classList.add("pks");bub("Chacun a ses lettres, d’accord.")}],
+["Commencer : piocher la première carte",()=>round()]];
+function setup(){S.setup=0;stepUI()}
+function stepUI(){const i=S.setup,s=STEPS[i];say(`<b>Mise en place</b> (${i+1}/${STEPS.length}) : vous installez le jeu pour deux.`);btns([[s[0],()=>{s[1]();S.setup++;if(i<STEPS.length-1)stepUI()}]])}
+const mini=(c,s)=>`<div class="pc q" style="--c:${c.c}">${c.t}<br>${s==="A"?"côté alternant":"côté tuteur"}</div>`;
+function choose(c,s){const d=c[s];return new Promise(r=>{res=r;H.c.innerHTML=`<div class="qc" style="--c:${c.c}"><header><b>${c.t.toUpperCase()}</b><span>${s==="A"?"CÔTÉ ALTERNANT":"CÔTÉ TUTEUR"}</span></header><p>${d.q}</p>${d.o.map((o,i)=>`<button data-i="${i}"><i>${L[i]}</i>${o}</button>`).join("")}</div>`;
+$$("#cardv button").forEach(b=>b.onclick=()=>{$$("#cardv button").forEach(x=>x.disabled=true);r(+b.dataset.i)})})}
+function tok(k){S.tok++;const s=$$("#chem i")[S.tok-1];if(s){s.innerHTML=`<u class="tok ${k}"></u>`}}
+async function round(){const c=CARDS[S.ci],s=S.side,A=s==="A",d=c[s];
+$("#s-q").innerHTML=mini(c,s);["alt","tut","par"].forEach(k=>$("#s-"+k).innerHTML="");$("#s-alt").textContent="ADRIEN";$("#s-tut").textContent="VOUS";$("#s-par").textContent="PARLONS-EN";
+say(A?`<b>Carte ${S.ci+1}/3 · Adrien répond</b> en secret. Devinez sa réponse.`:`<b>Carte ${S.ci+1}/3 · à vous de répondre</b>, honnêtement. Adrien devinera.`);
+bub(A?"Je choisis ma réponse…":"Voyons ce que tu vas répondre…");btns([["Je passe",()=>res&&res(-1),"ghost"]]);
+const me=await choose(c,s);
+if(me<0){H.c.innerHTML="";bub("Pas de souci, on passe.","s");say("Vous avez posé « Je passe » : aucune explication à donner.");btns([]);await wait(1500);return next()}
+btns([]);const adr=A?c.ans:c.guess;
+$("#s-alt").innerHTML='<div class="pc back a"></div>';$("#s-tut").innerHTML='<div class="pc back"></div>';bub("");await wait(900);
+$("#s-alt").innerHTML=`<div class="pc face a">${L[adr]}</div>`;$("#s-tut").innerHTML=`<div class="pc face t">${L[me]}</div>`;
+const bs=$$("#cardv button");bs[me].classList.add("me");bs[me].insertAdjacentHTML("beforeend","<em>vous</em>");bs[adr].classList.add("ad");bs[adr].insertAdjacentHTML("beforeend","<em>Adrien</em>");
+await wait(700);
+if(me===adr){S.acc++;tok("b");bub("Même longueur d’onde !","s");say('<span class="ver o">ACCORD</span> Vous avez choisi la même lettre. Jeton bleu : pas d’explication à donner.');btns([["Retourner la carte",next]])}
+else{S.ec++;$("#s-par").innerHTML='<div class="pc pl">PARLONS-EN</div>';bub(A?c.why:c.why2,"c");
+say(`<span class="ver k">ÉCART</span> Piochez une carte Parlons-en : « Qu’est-ce que je n’avais pas imaginé ? » Écoutez Adrien, puis dites ce que vous découvrez.`);
+btns([["J’ai compris : jeton jaune",()=>{tok("y");bub("Merci de m’avoir écouté.","s");btns([["Retourner la carte",next]])}]])}}
+function next(){H.c.innerHTML="";if(S.side==="A"){S.side="B";round()}else{S.side="A";S.ci++;S.ci>=CARDS.length?pacte():round()}}
+function pacte(){["q","alt","tut","par"].forEach(k=>$("#s-"+k).innerHTML="");say("<b>Fin des cartes.</b> Place au Pacte : choisissez l’engagement que vous prenez envers Adrien.");bub("Et toi, qu’est-ce que tu me proposes ?");btns(ENG.map(e=>[e,()=>fin(e),"opt"]))}
+function fin(e){bub("Moi, je note mes questions et je te les pose avant 10 h si je bloque.","s");H.c.innerHTML="";btns([]);say("Pacte conclu.");
+$("#ov").classList.add("on");$("#ovc").innerHTML=`<h2>Notre pacte de travail</h2><p><b>Vous :</b> ${e}</p><p><b>Adrien :</b> je note mes questions et je te les pose avant 10 h si je bloque.</p><p><b>Résultat de la partie :</b> ${S.acc} accord${S.acc>1?"s":""}, ${S.ec} écart${S.ec>1?"s":""}. Les écarts sont des découvertes : notez-les dans le carnet.</p><p class="pg">Le kit complet (cartes, plateau, fiche Pacte, carnet d’écarts) est à retrouver dans la Boîte à outils.</p><button onclick="start()">Rejouer</button>`}
+$$("#board .sl").forEach(e=>e.dataset.l=e.innerHTML);
+intro();
+</script>
+</body>
+</html>

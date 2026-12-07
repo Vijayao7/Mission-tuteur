@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Même longueur d’onde</title>
+<style>
+:root{color-scheme:light;--ink:#172e32;--teal:#16554e;--paper:#f8f2e6;--line:#c6cbbb}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.5 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:clamp(16px,5vw,44px)}header{border-bottom:1px solid var(--line);padding-bottom:18px}h1{font:700 clamp(2.4rem,8vw,4.4rem)/1 Georgia,serif;margin:12px 0;letter-spacing:-.05em}h2{font:700 1.65rem/1.18 Georgia,serif;margin:0 0 12px}.tag{color:var(--teal);font-weight:750}.panel,details{margin-top:18px;background:#fffdf7;border:1px solid var(--line);border-radius:16px;padding:clamp(15px,4vw,27px)}summary{cursor:pointer;font-weight:700}nav,.line{display:flex;flex-wrap:wrap;gap:12px;align-items:center}a{color:var(--teal)}button,input,textarea,select{font:inherit}button{background:var(--teal);color:white;border:1px solid var(--teal);border-radius:9px;padding:10px 15px;min-height:44px;cursor:pointer}button.secondary{color:var(--teal);background:transparent}button:disabled{opacity:.55;cursor:default}input,textarea,select{width:100%;padding:9px;border:1px solid #788c84;border-radius:7px;background:white;color:var(--ink)}label{display:block;margin:10px 0}textarea{min-height:65px}.options{display:grid;gap:8px;margin:12px 0}.options button{text-align:left;color:var(--ink);background:#eff6f0}.letter{display:inline-grid;place-items:center;min-width:28px;min-height:28px;margin-right:8px;background:#d6e8df;border-radius:6px;font-weight:750}.tokens{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.token{width:24px;height:24px;border:1px solid #7e9b90;border-radius:50%;background:#fff}.accord{background:#23679c}.ecart{background:#edb649}#error{color:#912f24}#link{overflow-wrap:anywhere}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a34a15;outline-offset:3px}.callout{background:#fff2ce;padding:13px;border-radius:9px}small{display:block}button+button{margin-top:0}
+</style></head>
+<body><main>
+<header><span class="tag">Jalon 4 · Tuteur et alternant</span><h1>Même longueur d’onde</h1><p>Un jeu à deux pour mieux comprendre vos façons de travailler et choisir un premier engagement ensemble.</p><nav><a href="/decouverte.html">Découvrir le jeu avec Adrien</a><a href="/kit.pdf" download="Meme_longueur_d_onde_kit.pdf">Télécharger le kit papier (PDF)</a></nav></header>
+<details><summary>Règles du jeu</summary>
+<ol><li>L’alternant répond à la première face et le tuteur devine sa réponse. Sur l’autre face, les rôles s’inversent.</li><li>Chaque choix reste secret jusqu’à ce que les deux réponses soient validées.</li><li>Même réponse : un jeton bleu. Réponses différentes : piochez une carte « Parlons-en », échangez à voix haute, puis confirmez pour recevoir un jeton jaune.</li><li>Chacun peut passer une carte sans se justifier. Les accords et les écarts comptent autant.</li><li>En partie classique, le jeu se termine après 8 jetons ou 6 cartes jouées, puis vous rédigez un pacte. En mode éclair, jouez jusqu’à 3 cartes d’un même thème et convenez d’un engagement à l’oral.</li></ol><p>Parlez de situations de travail concrètes. Il n’y a ni bonne réponse ni gagnant. À distance, utilisez votre appel habituel pour échanger.</p></details>
+<p id="error" role="alert"></p><section id="game" class="panel" aria-label="Plateau de jeu"></section>
+</main>
+<script type="module">
+const board=document.querySelector('#game'), error=document.querySelector('#error');
+const params=new URLSearchParams(location.hash.slice(1));
+let session=JSON.parse(sessionStorage.getItem('onde-session')||'null');
+if(params.has('salon')&&session?.id!==params.get('salon'))session=null;
+let current=null,busy=false,polling=false;
+function node(tag,text,parent=board){
+ const el=document.createElement(tag);if(text!=null)el.textContent=text;parent.append(el);return el;
+}
+function button(label,fn,parent=board){
+ const b=node('button',label,parent);b.type='button';b.onclick=fn;return b;
+}
+async function request(path,data){
+ const res=await fetch('/api/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+ const result=await res.json();if(!res.ok)throw Object.assign(Error(result.error),{status:res.status});return result;
+}
+async function run(fn){
+ if(busy)return;
+ busy=true;error.textContent='';
+ try{await fn()}catch(e){error.textContent=e.message}finally{busy=false}
+}
+function save(value){
+ session=value;sessionStorage.setItem('onde-session',JSON.stringify(value));
+ history.replaceState(null,'',location.pathname);
+}
+function landing(){
+ board.replaceChildren();
+ if(params.has('salon')&&params.has('invitation')){
+  node('h2','Rejoindre la partie',board);
+  node('p','Ton tuteur ou ta tutrice t’invite à jouer. Prévoyez un moment pour échanger à voix haute.');
+  button('Rejoindre comme alternant',()=>run(async()=>{
+   const id=params.get('salon'),{key}=await request('join',{id,invite:params.get('invitation')});
+   save({id,key});await refresh();
+  }));return;
+ }
+ node('h2','Créer une partie');
+ node('p','Crée un salon et partage le lien avec ton alternant. Vous pouvez jouer sur deux smartphones ou sur un ordinateur et un smartphone.');
+ const mode=node('select',null,node('label','Format'));mode.add(new Option('Classique · 10 à 15 min','standard'));mode.add(new Option('Éclair · environ 5 min','eclair'));
+ const themeLabel=node('label','Thème de la partie éclair');themeLabel.hidden=true;
+ const theme=node('select',null,themeLabel);['Façon de travailler','Erreurs et imprévus','Feedback et attentes'].forEach(t=>theme.add(new Option(t)));
+ mode.onchange=()=>themeLabel.hidden=mode.value!=='eclair';
+ button('Créer mon salon',()=>run(async()=>{save(await request('create',{mode:mode.value,theme:theme.value}));await refresh()}));
+}
+function invitation(){
+ const url=new URL(location.pathname,location.origin);
+ url.hash=new URLSearchParams({salon:session.id,invitation:session.invite});return url.href;
+}
+async function refresh(){
+ if(!session)return;
+ const active=session;
+ try{
+  const result=await request('state',active);
+  if(session!==active||current&&result.version<=current.version)return;
+  current=result;render(result);error.textContent='';
+ }catch(e){
+  if(session!==active)return;
+  if(e.status===404||e.status===403){session=null;current=null;sessionStorage.removeItem('onde-session');params.delete('salon');landing()}
+  error.textContent=e.message;
+ }
+}
+function play(s,action,extra={}){
+ return run(async()=>{
+  const result=await request('play',{...session,version:s.version,card:s.index,side:s.side,action,...extra});
+  if(!current||result.version>current.version){current=result;render(result)}
+ });
+}
+const labels={decouverte:'Ce que nous avons découvert',tuteur:'Engagement du tuteur',alternant:'Engagement de l’alternant',rituel:'Notre rituel commun',date:'Date de notre prochain point'};
+function pact(s){
+ node('h2',s.mode==='eclair'?'Un engagement à l’oral':'Notre pacte de travail');
+ if(s.mode==='eclair'){
+  node('p','Choisissez ensemble une petite action concrète à essayer. Dites quand vous la mettrez en place.');
+  if(s.phase==='pact'&&s.role==='tuteur')button('Terminer la partie',()=>play(s,'pact'));
+ }else if(s.phase==='pact'&&s.role==='tuteur'){
+  node('p','Complétez la fiche ensemble, puis enregistrez-la pour que chacun puisse la télécharger.');
+  const tips=node('details');node('summary','Cartes Engagement',tips);const list=node('ul',null,tips);
+  s.engagements.forEach(t=>node('li',t,list));
+  const form=node('form'),fields={};
+  for(const [key,label] of Object.entries(labels)){
+   fields[key]=node(key==='date'?'input':'textarea',null,node('label',label,form));
+   fields[key].maxLength=1000;if(key==='date')fields[key].type='date';
+  }
+  const submit=node('button','Enregistrer le pacte',form);submit.type='submit';
+  form.onsubmit=e=>{e.preventDefault();play(s,'pact',{pact:Object.fromEntries(Object.entries(fields).map(([k,v])=>[k,v.value]))})};
+ }else if(s.phase==='pact')node('p','Discutez de votre pacte ensemble. Ton tuteur le saisit, puis il apparaîtra ici.');
+ if(s.phase==='done'){
+  for(const [k,v] of Object.entries(s.pact))if(v)node('p',labels[k]+' — '+v);
+  const title='Même longueur d’onde\nPacte et carnet d’écarts\n\n';
+  const lines=Object.entries(s.pact).filter(([,v])=>v).map(([k,v])=>labels[k]+' — '+v);
+  const counts=s.stats.accord+' accord(s), '+s.stats.ecart+' écart(s), '+s.stats.passes+' carte(s) passée(s).';
+  const record=s.record.map(r=>r.theme+' · côté '+(r.side===0?'alternant':'tuteur')+' · '+(r.type==='accord'?'accord':'écart'));
+  button('Télécharger le récapitulatif',()=>{
+   const url=URL.createObjectURL(new Blob([title,...lines.map(x=>x+'\n'),'\n'+counts+'\n',record.join('\n')],{type:'text/plain;charset=utf-8'}));
+   const a=document.createElement('a');a.href=url;a.download='pacte-et-carnet.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
+  node('p',counts);
+ }
+}
+function render(s){
+ board.replaceChildren();
+ if(s.phase==='lobby'){
+  node('h2','En attente de ton alternant');node('p','Envoie ce lien à la personne avec qui tu veux jouer.');
+  const url=invitation(), link=node('a',url);link.href=url;link.id='link';
+  const row=node('div',null);row.className='line';
+  button('Copier le lien',e=>run(async()=>{await navigator.clipboard.writeText(url);copy.textContent='Lien copié'}),row);
+  const copy=row.lastElementChild;
+  if(navigator.share)button('Partager',()=>run(async()=>{try{await navigator.share({title:'Même longueur d’onde',url})}catch(e){if(e.name!=='AbortError')throw e}}),row);
+  return;
+ }
+ node('small',s.role==='tuteur'?'Tu joues côté tutorat':'Tu joues côté alternance').className='tag';
+ const tokens=node('div',null);tokens.className='tokens';tokens.setAttribute('aria-label',s.stats.accord+' accords et '+s.stats.ecart+' écarts');
+ for(let i=0;i<8;i++){const t=node('span',null,tokens);t.className='token '+(i<s.stats.accord?'accord':i<s.stats.accord+s.stats.ecart?'ecart':'');t.setAttribute('aria-hidden','true')}
+ if(s.phase==='done'||s.phase==='pact'){pact(s);return}
+ const responder=s.side===0?'alternant':'tuteur';
+ node('span',s.card.theme+' · face '+responder).className='tag';node('h2',s.card.question);
+ if(s.phase==='question'){
+  node('p',s.role===responder?'Choisis ce qui te ressemble le plus.':'Devine la réponse que l’autre personne va choisir.');
+  const choices=node('div');choices.className='options';
+  s.card.options.forEach((text,i)=>{
+   const b=button(null,()=>play(s,'answer',{choice:i}),choices);node('span','ABCD'[i],b).className='letter';b.append(text);
+   b.disabled=s.waiting;
+  });
+  if(s.waiting)node('p','Ton choix '+ 'ABCD'[s.mine] +' est enregistré. Il reste secret jusqu’au dévoilement.');
+  button('Je passe',()=>play(s,'pass')).className='secondary';
+ }else{
+  const guesser=responder==='alternant'?'tuteur':'alternant';
+  node('p','Réponse choisie · '+s.card.options[s.result[responder]]);
+  node('p','Réponse devinée · '+s.card.options[s.result[guesser]]);
+  node('p',s.prompt?'Un écart · Parlons-en : '+s.prompt:'Un accord · Vous avez choisi la même réponse.').className='callout';
+  if(s.prompt)node('p','Chacun explique à voix haute son choix ou ce qu’il avait imaginé.');
+  const b=button(s.confirmed?'En attente de l’autre personne':s.prompt?'Nous avons échangé':'Continuer',()=>play(s,'ready'));b.disabled=s.confirmed;
+ }
+}
+if(session)await refresh();else landing();
+setInterval(async()=>{if(polling||busy||!session)return;polling=true;try{await refresh()}finally{polling=false}},1100);
+</script></body></html>
